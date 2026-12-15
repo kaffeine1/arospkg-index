@@ -4,7 +4,7 @@
  "id": "mplayer",
  "arch": "x86_64",
  "abi": "v11",
- "date": "2026-12-15",
+ "date": "2026-11-23",
  "sha256": "ddc7ebd07d7b5ca3f31a0d0d52df1683f06f7fb985369fec328cc219b1bf7dfc",
  "size": 9182048,
  "manifest_digest": "ce7751c9d16bd501c447355161b48c8815e7721e5bfe2f2dc89c5440b3485375",

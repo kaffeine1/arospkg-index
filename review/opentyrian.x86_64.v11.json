@@ -4,7 +4,7 @@
  "id": "opentyrian",
  "arch": "x86_64",
  "abi": "v11",
- "date": "2026-12-15",
+ "date": "2026-11-23",
  "sha256": "115d621c63f51c1c81069877b47fc7ab91fd74587e9e22d7828be8d76adf46b7",
  "size": 4591126,
  "manifest_digest": "5afdb0809b96815da6a184ca90c20547c95e625e185a5101cd3a5f714e057b8c",
