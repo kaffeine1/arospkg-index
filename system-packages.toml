@@ -1,0 +1,17 @@
+# System packages a maintainer has reviewed.
+#
+# A manifest with kind = "system" puts files into the system itself (C:,
+# Libs:, ENVARC: and so on), and apkg 0.9 lets it replace any file it lists.
+# The AROS Packages channel therefore signs it with the system key, the only
+# key with the system permission, and only for the archive listed here with
+# the SHA-256 that was reviewed. A new archive, a new revision included, is
+# reviewed and listed again; until then the channel keeps the previous one.
+#
+# Before adding a row, read every path in the report the check on the pull
+# request prints for the package, and the configuration files it keeps.
+#
+# [[package]]
+# id     = "example"
+# arch   = "x86_64"
+# abi    = "v1"
+# sha256 = "<the archive's SHA-256, as in its manifest>"
