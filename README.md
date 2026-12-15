@@ -52,7 +52,11 @@ After a merge the pictures are scaled and published on the branch `media`, and `
 
 ## AROS Packages for apkg 0.9
 
-apkg 0.9 reads signed channels instead of `index-v3.json`. The publish workflow makes them from the same manifests, one channel per target, under the name AROS Packages. Each archive is built into apkg 0.9's package format and signed by this repository: authors keep publishing ZIP files and never sign anything. The channel metadata is on the branch `channel`, with the trust policy and the channel ids in `policy.json` and `channels.json`. The package archives are assets of the release `channel-archives`.
+apkg 0.9 reads signed channels instead of `index-v3.json`. The publish workflow makes them from the same manifests, one channel per target, under the name AROS Packages. Each archive is built into apkg 0.9's package format and signed by this repository: authors keep publishing ZIP files and never sign anything. The channel metadata is on the branch `channel`, with the trust policy and the channel ids in `policy.json` and `channels.json`.
+
+No package archive is stored here. apkg 0.9 downloads the author's ZIP or LHA from the address in the manifest, as apkg 0.8 does, and builds the signed package from it with the small files in `<target>/upstream/` on the branch `channel`. If the author's file changes or disappears, that version cannot be installed until the manifest is updated.
+
+`apkg_version` in `overrides/` gives apkg 0.9 a version it can order (dotted numbers, optionally `-rcN`, `-testN` or `-previewN`, then `-rN`) when the manifest's `version` is not one, for example `0.9.0-preview1` for `v0.9.0b1`. apkg 0.8 keeps showing `version`.
 
 Applications are signed with a key that has no system permission, so apkg 0.9 never lets one write outside its own folder.
 

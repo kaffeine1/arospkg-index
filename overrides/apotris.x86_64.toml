@@ -1,0 +1,2 @@
+# apkg 0.9 orders versions as dotted numbers. Version text 4.2.0a: the first letter release after 4.2.0.
+apkg_version = "4.2.0.1"

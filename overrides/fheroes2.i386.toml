@@ -1,0 +1,2 @@
+# apkg 0.9 orders versions as dotted numbers. Version text r2860: source revision 2860, before any numbered release.
+apkg_version = "0.2860"
