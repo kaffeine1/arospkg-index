@@ -26,11 +26,23 @@
 # downloads from the address in the manifest. The keys come from the secret
 # APKG_PACKAGES_KEYS (tools/make-channel-keys.sh); without it that step says
 # so and does nothing, and the catalogue for apkg 0.8 is published as before.
+#
+# A package leaves a channel only when a newer build replaces it or
+# aros-packages.toml withdraws it. Whatever else fails (a download, other
+# bytes at the author's address, a manifest that cannot be built), the last
+# published entry stays; errors fail the step after the channels are
+# published, warnings do not, and the run summary lists both with the
+# number of packages per target before and after. If a package would
+# disappear, or what is about to be pushed is not signed and complete,
+# nothing is pushed. docs/aros-packages-publication.md says how to return
+# to an earlier catalogue or channel (inputs review_dates_from and
+# restore_channel below).
 name: publish
 on:
   push:
     branches: [main]
-    paths: ["manifests/**", "overrides/**", "runtime-tests/**", "gallery/**", "system-packages.toml"]
+    paths: ["manifests/**", "overrides/**", "runtime-tests/**", "gallery/**", "system-packages.toml",
+            "aros-packages.toml"]
   workflow_dispatch:
     inputs:
       base:
@@ -42,6 +54,14 @@ on:
         required: false
         type: boolean
         default: false
+      review_dates_from:
+        description: "A published commit: records reviewed again since without a change get back their date there"
+        required: false
+        type: string
+      restore_channel:
+        description: "TARGET=SNAPSHOT (space separated): sign a kept snapshot's entries again as the current channel"
+        required: false
+        type: string
 permissions:
   contents: write
 concurrency:
@@ -67,7 +87,7 @@ jobs:
           # A test copy of this repository sets TOOLS_REPO/TOOLS_REF to test tools;
           # here they are unset and the pinned arospkg commit is used.
           repository: ${{ vars.TOOLS_REPO || 'tomaszstaniak/arospkg' }}
-          ref: ${{ vars.TOOLS_REF || '3fe67b88131a69d6650a8b3a842249babf9915f0' }}
+          ref: ${{ vars.TOOLS_REF || '0f25cb65818ba180249cb06256db47a0faf2d09d' }}
           path: .tools
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -82,6 +102,7 @@ jobs:
           # Blank unless given by hand: then the branch `published` is the base.
           BASE_REF: ${{ inputs.base }}
           REVIEW_ALL: ${{ inputs.review_all && '--review-all' || '' }}
+          REVIEW_DATES_FROM: ${{ inputs.review_dates_from }}
           # Used only by the push; publish_index.py keeps it from the check,
           # which reads the archives.
           TOKEN: ${{ github.token }}
@@ -90,13 +111,14 @@ jobs:
           MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/media/
         run: python3 .tools/tools/publish_index.py . --remote "https://github.com/${GITHUB_REPOSITORY}.git"
              --start "$GITHUB_SHA" ${BASE_REF:+--base "$BASE_REF"} --cache "$RUNNER_TEMP/archives" $REVIEW_ALL
+             ${REVIEW_DATES_FROM:+--review-dates-from "$REVIEW_DATES_FROM"}
       # apkg 0.9's engine and its tools, at a fixed commit, never from a pull
       # request: they build and sign the channel's archives.
       - uses: actions/checkout@v4
         if: env.HAS_CHANNEL_KEYS == 'true'
         with:
           repository: ${{ vars.ENGINE_REPO || 'pomaros/apkg-fusion' }}
-          ref: ${{ vars.ENGINE_REF || '069da7a3b8f832cd639133cbde0f391ff0af21b9' }}
+          ref: ${{ vars.ENGINE_REF || '259379effe08fb63040c79275f66ba1953d2257f' }}
           path: .engine
           persist-credentials: false
       - name: Build apkg 0.9
@@ -107,5 +129,9 @@ jobs:
           APKG_PACKAGES_KEYS: ${{ secrets.APKG_PACKAGES_KEYS }}
           # The push to the branch channel.
           TOKEN: ${{ github.token }}
-        run: python3 .tools/tools/publish_channel.py . --remote "https://github.com/${GITHUB_REPOSITORY}.git"
-             --engine-source .engine --cache "$RUNNER_TEMP/channel-archives"
+          RESTORE: ${{ inputs.restore_channel }}
+        run: |
+          restore=()
+          for r in $RESTORE; do restore+=(--restore "$r"); done
+          python3 .tools/tools/publish_channel.py . --remote "https://github.com/${GITHUB_REPOSITORY}.git" \
+            --engine-source .engine --cache "$RUNNER_TEMP/channel-archives" "${restore[@]}"

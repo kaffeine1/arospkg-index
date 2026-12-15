@@ -60,6 +60,8 @@ No package archive is stored here. apkg 0.9 downloads the author's ZIP or LHA fr
 
 Applications are signed with a key that has no system permission, so apkg 0.9 never lets one write outside its own folder.
 
+If a new archive cannot be downloaded or built, the channel keeps the version it already has. A version leaves the channel only when a newer one replaces it or a maintainer withdraws it in `aros-packages.toml`, which also lists the few manifests apkg 0.9 cannot carry as they are, with the reasons. [Publishing AROS Packages, and going back](docs/aros-packages-publication.md) explains this for maintainers.
+
 ## System packages
 
 A manifest with `kind = "system"` installs files into the system itself, for example libraries or preferences, and only apkg 0.9 installs it. Such a package is signed with the system key, the only one with that permission. The check on the pull request prints every path it installs. A maintainer reads them and lists the exact archive, by its SHA-256, in `system-packages.toml`. Only then is it signed and published. A new version is reviewed again, and until then the channel keeps the previous one. System packages are not listed for apkg 0.8.
@@ -117,6 +119,7 @@ arospkg 0.7.8 is the last client built for i386. The i386 entries stay in the in
 - `runtime-tests/`: records of who installed and started which archive, on which system and when.
 - `gallery/`: screenshots, in one drawer per application id.
 - `system-packages.toml`: the system packages a maintainer has reviewed, each for one archive.
+- `aros-packages.toml`: what the AROS Packages channels leave out on purpose, and withdrawn packages.
 - `review/` and `history.json`: results of the automatic review and first publication dates, written by the publish workflow.
 - `index-v3.json`: generated catalogue for apkg 0.6 and later.
 - `index-v2.json` and `index.json`: generated catalogues for older clients.

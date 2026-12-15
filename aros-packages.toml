@@ -1,0 +1,64 @@
+# AROS Packages, the signed apkg 0.9 channels made from this catalogue
+# (tools/mkchannel.py in arospkg), and what they leave out on purpose.
+# A pull request changes this file; the check and the publish workflow read
+# it. Nothing else removes a package from a channel.
+#
+# [[unsupported]]: an approved manifest apkg 0.9 cannot carry as it is,
+# for this archive (its SHA-256). The publication names it as a warning.
+# A new archive is tried again; if it fails too, the run fails until the
+# new archive is listed here or the problem is fixed.
+#
+# [[withdrawn]]: a package removed from one target's channel on purpose
+# (id, target, reason). Its approved manifest, if any, is not built while
+# it is listed. A package that leaves the catalogue without a line here
+# stays in the channel, and the publication fails until one is added.
+
+[[unsupported]]
+manifest = "ab3dhd.x86_64.toml"
+sha256 = "067e3bbc32de0407cd5c9dfe96ae688c526a7fc54ec80e54373704baa3a40bc5"
+reason = "Alien Breed HD/data/pal/ShadePal.aminc is an AmigaOS m68k hunk file in the game data; apkg 0.9 refuses programs for another CPU in an application's drawer"
+
+[[unsupported]]
+manifest = "amiberry.x86_64.toml"
+sha256 = "2c0ae0ac5bda65e98b0d2d776601248a27f2190c15bd26e14711f4ba0c4c9451"
+reason = "amiberry/whdboot/AmiQuit and other whdboot files are m68k programs the emulator runs inside its Amiga; apkg 0.9 refuses programs for another CPU in an application's drawer"
+
+[[unsupported]]
+manifest = "potrace.x86_64.toml"
+sha256 = "2c6bac0fe4b8d84ab64e6558b6d8abe758b6911e3ebda5278df18f349f7923bb"
+reason = "Potrace/mkbitmap is an i386 program in the x86_64 drawer; apkg 0.9 refuses programs for another CPU in an application's drawer"
+
+[[unsupported]]
+manifest = "qlview.i386.toml"
+sha256 = "ef031b1814450656a124334ae3adc9f212a210ae4ebb1a0dc5f96b762fd64721"
+reason = "QLView is a PowerPC ELF program (machine 20) in the i386 drawer; apkg 0.9 refuses programs for another CPU in an application's drawer"
+
+[[unsupported]]
+manifest = "rescode.i386.toml"
+sha256 = "40fcacf43ae2b8a0a1d5af6eac1f45721a039da05f3dac6384ff2e980f3b351b"
+reason = "ResCode/rescode_68k is an m68k program beside the i386 one; apkg 0.9 refuses programs for another CPU in an application's drawer"
+
+[[unsupported]]
+manifest = "rescode.x86_64.toml"
+sha256 = "20390af4424f167727fc0765db0bf0cd96f581942272694e5e047fd8df799407"
+reason = "ResCode/Source/rescode_68k is an m68k program beside the x86_64 one; apkg 0.9 refuses programs for another CPU in an application's drawer"
+
+[[unsupported]]
+manifest = "skandalfoclock.i386.toml"
+sha256 = "79479f0c25ca4700f9052291e2d4e24da535e205f7afcaa2334b82bb1088b767"
+reason = "a catalog file name in the archive is in a Latin-1 code page, not UTF-8; apkg-build cannot keep such a name (source inventory or .ameta cannot be preserved)"
+
+[[unsupported]]
+manifest = "skandalfoclock.x86_64.toml"
+sha256 = "d687ccb1d86163e866d1338b404c836dfc6544a01e1f7d3e33bb17ca2f35559b"
+reason = "a catalog file name in the archive is in a Latin-1 code page, not UTF-8 (SkandalfoClock/Catalogs/); apkg-build cannot keep such a name (source inventory or .ameta cannot be preserved)"
+
+[[unsupported]]
+manifest = "sploiner.i386.toml"
+sha256 = "286e8a3a42160dfc2f4fa8a288d3274d0af2127822a479e302c1debd3ca88b11"
+reason = "sploiner/sploiner.amiga is an m68k program beside the i386 one; apkg 0.9 refuses programs for another CPU in an application's drawer"
+
+[[unsupported]]
+manifest = "zgloom.x86_64.toml"
+sha256 = "c6354316795d1ab981de937db5f8fa0bc156920cb5144f89acf9833407f1e942"
+reason = "ZGloom/gloom3/sfxs/Play16 is an m68k program from the original game files; apkg 0.9 refuses programs for another CPU in an application's drawer"
