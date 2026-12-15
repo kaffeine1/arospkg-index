@@ -4,14 +4,15 @@
  "id": "protrekkr",
  "arch": "x86_64",
  "abi": "v11",
- "date": "2026-11-23",
+ "date": "2026-12-15",
  "sha256": "0afb82a286d2104510be6e1856ce68e4d0bdb5b264eed7f6188561c9d4ae719e",
  "size": 13261598,
  "manifest_digest": "3c70279ef62a4f51c47befe8f72a1f500f550e5429755b3d2db6d1eb15223c58",
  "result": "passed",
  "sizes": {
   "largest_member": 2313896,
-  "unpacked": 18239926
+  "unpacked": 18239926,
+  "kind": "zip"
  },
  "checks": [
   {

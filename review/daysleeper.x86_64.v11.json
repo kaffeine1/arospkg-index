@@ -4,14 +4,15 @@
  "id": "daysleeper",
  "arch": "x86_64",
  "abi": "v11",
- "date": "2026-11-23",
+ "date": "2026-12-15",
  "sha256": "3706787f3e4c338f8cb96fa3e0f2cc49c709e7f905bb74cb26809fe8e245a27a",
  "size": 125256,
  "manifest_digest": "2161568fce959827562a62222009b76312dafbea2b160ecf370652f5afbabfed",
  "result": "passed",
  "sizes": {
   "largest_member": 51232,
-  "unpacked": 162145
+  "unpacked": 162145,
+  "kind": "zip"
  },
  "checks": [
   {

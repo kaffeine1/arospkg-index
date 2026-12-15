@@ -4,14 +4,15 @@
  "id": "rtf-riddle",
  "arch": "x86_64",
  "abi": "v11",
- "date": "2026-11-23",
+ "date": "2026-12-15",
  "sha256": "ad9f2cf132615957e82064e9dd4f9062c6e3f3e7feab836cca70a5882b43816f",
  "size": 166679,
  "manifest_digest": "3f0ae3e369e1d4ca9060c2e4891058aa3d4d04a934b12945d9a07007e5c7b14a",
  "result": "passed",
  "sizes": {
   "largest_member": 141981,
-  "unpacked": 437901
+  "unpacked": 437901,
+  "kind": "zip"
  },
  "checks": [
   {

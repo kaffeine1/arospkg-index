@@ -4,14 +4,15 @@
  "id": "fheroes2",
  "arch": "i386",
  "abi": "v0",
- "date": "2026-11-23",
+ "date": "2026-12-15",
  "sha256": "aee75aae8d623622be48d854e81b0415f4aa2e4fd1cebbf55521425ca25c24f3",
  "size": 6158795,
  "manifest_digest": "7fc6a3ed317637d28321eb0285474ff4b2d16435cee34308c7940283e04c1fe0",
  "result": "passed",
  "sizes": {
   "largest_member": 11810857,
-  "unpacked": 15310119
+  "unpacked": 15310119,
+  "kind": "lha"
  },
  "checks": [
   {
