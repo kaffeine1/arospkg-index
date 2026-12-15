@@ -62,3 +62,23 @@ reason = "sploiner/sploiner.amiga is an m68k program beside the i386 one; apkg 0
 manifest = "zgloom.x86_64.toml"
 sha256 = "c6354316795d1ab981de937db5f8fa0bc156920cb5144f89acf9833407f1e942"
 reason = "ZGloom/gloom3/sfxs/Play16 is an m68k program from the original game files; apkg 0.9 refuses programs for another CPU in an application's drawer"
+
+[[withdrawn]]
+id = "arospkg"
+target = "aarch64-aros-v1-raspi"
+reason = "arospkg 0.8 is the apkg 0.8 client, and these channels are read only by apkg 0.9, which a root already has. Installed with apkg 0.9 into SYS:Packages, its apkg and PkgManager open SYS:Packages as their own root and create SYS:Packages/db there, after which apkg 0.9 refuses every change to that root; its self-update also offers to replace C:apkg with the 0.8 one. Remove this line when an arospkg built on apkg 0.9 is approved."
+
+[[withdrawn]]
+id = "arospkg"
+target = "i386-aros-v0-native"
+reason = "arospkg 0.8 is the apkg 0.8 client, and these channels are read only by apkg 0.9, which a root already has. Installed with apkg 0.9 into SYS:Packages, its apkg and PkgManager open SYS:Packages as their own root and create SYS:Packages/db there, after which apkg 0.9 refuses every change to that root; its self-update also offers to replace C:apkg with the 0.8 one. Remove this line when an arospkg built on apkg 0.9 is approved."
+
+[[withdrawn]]
+id = "arospkg"
+target = "x86_64-aros-v1-native"
+reason = "arospkg 0.8 is the apkg 0.8 client, and these channels are read only by apkg 0.9, which a root already has. Installed with apkg 0.9 into SYS:Packages, its apkg and PkgManager open SYS:Packages as their own root and create SYS:Packages/db there, after which apkg 0.9 refuses every change to that root; its self-update also offers to replace C:apkg with the 0.8 one. Remove this line when an arospkg built on apkg 0.9 is approved."
+
+[[withdrawn]]
+id = "arospkg"
+target = "x86_64-aros-v11-native"
+reason = "arospkg 0.8 is the apkg 0.8 client, and these channels are read only by apkg 0.9, which a root already has. Installed with apkg 0.9 into SYS:Packages, its apkg and PkgManager open SYS:Packages as their own root and create SYS:Packages/db there, after which apkg 0.9 refuses every change to that root; its self-update also offers to replace C:apkg with the 0.8 one. Remove this line when an arospkg built on apkg 0.9 is approved."
