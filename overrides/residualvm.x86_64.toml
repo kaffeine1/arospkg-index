@@ -1,0 +1,2 @@
+# apkg 0.9 orders versions as dotted numbers. Version text 0.3.1-1: port release 1 of 0.3.1.
+apkg_version = "0.3.1-r1"

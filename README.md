@@ -18,6 +18,16 @@ This downloads the archive, measures its size and SHA-256 and opens a pull reque
 
 The [authoring guide](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/authoring.md) explains how to install `apkg-pack` and describe a package.
 
+If you already publish a ZIP, for example on AROS Archives or Aminet, keep it as it is. Write the manifest as a separate file, check the two together and submit them:
+
+```sh
+python3 apkg-pack.pyz check --manifest myapp.toml myapp.zip
+python3 apkg-pack.pyz submit <archive-url> --manifest myapp.toml --dry-run
+python3 apkg-pack.pyz submit <archive-url> --manifest myapp.toml --pr
+```
+
+[Publish an existing archive in AROS Packages](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/aros-packages.md) explains this, and system packages.
+
 Pull requests are checked automatically. The CI downloads the archive, verifies its size and SHA-256, validates the manifest and the archive layout, and checks that the indexes can be regenerated. A maintainer reviews the submission before merging, and users see the package the next time they update their index.
 
 We don't have to run your program before it is listed.
@@ -39,6 +49,20 @@ Repeat `--screenshot` and `--caption` for more; the screenshots you give replace
 Icons need nothing from you. When the icon of the program that `[launch]` names, or else the drawer icon, is a PNG icon, the catalogue takes it from the archive.
 
 After a merge the pictures are scaled and published on the branch `media`, and `index-v3.json` names them.
+
+## AROS Packages for apkg 0.9
+
+apkg 0.9 reads signed channels instead of `index-v3.json`. The publish workflow makes them from the same manifests, one channel per target, under the name AROS Packages. Each archive is built into apkg 0.9's package format and signed by this repository: authors keep publishing ZIP files and never sign anything. The channel metadata is on the branch `channel`, with the trust policy and the channel ids in `policy.json` and `channels.json`.
+
+No package archive is stored here. apkg 0.9 downloads the author's ZIP or LHA from the address in the manifest, as apkg 0.8 does, and builds the signed package from it with the small files in `<target>/upstream/` on the branch `channel`. If the author's file changes or disappears, that version cannot be installed until the manifest is updated.
+
+`apkg_version` in `overrides/` gives apkg 0.9 a version it can order (dotted numbers, optionally `-rcN`, `-testN` or `-previewN`, then `-rN`) when the manifest's `version` is not one, for example `0.9.0-preview1` for `v0.9.0b1`. apkg 0.8 keeps showing `version`.
+
+Applications are signed with a key that has no system permission, so apkg 0.9 never lets one write outside its own folder.
+
+## System packages
+
+A manifest with `kind = "system"` installs files into the system itself, for example libraries or preferences, and only apkg 0.9 installs it. Such a package is signed with the system key, the only one with that permission. The check on the pull request prints every path it installs. A maintainer reads them and lists the exact archive, by its SHA-256, in `system-packages.toml`. Only then is it signed and published. A new version is reviewed again, and until then the channel keeps the previous one. System packages are not listed for apkg 0.8.
 
 ## The package description
 
@@ -92,9 +116,11 @@ arospkg 0.7.8 is the last client built for i386. The i386 entries stay in the in
 - `overrides/`: maintainer corrections to package metadata, where needed.
 - `runtime-tests/`: records of who installed and started which archive, on which system and when.
 - `gallery/`: screenshots, in one drawer per application id.
+- `system-packages.toml`: the system packages a maintainer has reviewed, each for one archive.
 - `review/` and `history.json`: results of the automatic review and first publication dates, written by the publish workflow.
 - `index-v3.json`: generated catalogue for apkg 0.6 and later.
 - `index-v2.json` and `index.json`: generated catalogues for older clients.
+- The branch `channel`: the generated AROS Packages channels for apkg 0.9.
 
 The indexes are generated from the manifests. Don't edit them, `review/` or `history.json` manually.
 

@@ -7,10 +7,14 @@
 # because only the publish workflow writes them. Screenshots in gallery/
 # are checked against their rules (PNG, at most 6, 1280 x 800 and 512 KiB
 # each, a listed application) from their bytes alone; no picture is decoded.
+# Each changed archive also gets the report apkg-pack check gives its
+# author, and a kind = "system" manifest fails until a maintainer has listed
+# its archive in system-packages.toml.
 name: check
 on:
   pull_request:
-    paths: ["manifests/**", "overrides/**", "runtime-tests/**", "review/**", "history.json", "gallery/**"]
+    paths: ["manifests/**", "overrides/**", "runtime-tests/**", "review/**", "history.json", "gallery/**",
+            "system-packages.toml"]
 permissions:
   contents: read
 jobs:
@@ -28,7 +32,7 @@ jobs:
           # A test copy of this repository sets TOOLS_REPO/TOOLS_REF to test tools;
           # here they are unset and the pinned arospkg commit is used.
           repository: ${{ vars.TOOLS_REPO || 'tomaszstaniak/arospkg' }}
-          ref: ${{ vars.TOOLS_REF || 'a4aacf893d3901f54d398b5fc5eda76dbb235da8' }}
+          ref: ${{ vars.TOOLS_REF || 'bcc06ff34e019159582d7d2af0eb0d7bb7e2d946' }}
           path: .tools
           persist-credentials: false
       - uses: actions/setup-python@v5

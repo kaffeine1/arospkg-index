@@ -1,0 +1,2 @@
+# apkg 0.9 orders versions as dotted numbers. Version text 3.97b: the second letter release of 3.97.
+apkg_version = "3.97.2"

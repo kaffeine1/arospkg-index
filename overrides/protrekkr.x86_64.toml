@@ -1,0 +1,2 @@
+# apkg 0.9 orders versions as dotted numbers. Version text 2.8.3PRE: a prerelease of 2.8.3.
+apkg_version = "2.8.3-preview1"

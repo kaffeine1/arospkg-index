@@ -1,0 +1,2 @@
+# apkg 0.9 orders versions as dotted numbers. Version text 2.1-fix-1: fix release 1 of 2.1.
+apkg_version = "2.1-r1"
