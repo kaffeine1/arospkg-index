@@ -87,7 +87,7 @@ jobs:
           # A test copy of this repository sets TOOLS_REPO/TOOLS_REF to test tools;
           # here they are unset and the pinned arospkg commit is used.
           repository: ${{ vars.TOOLS_REPO || 'tomaszstaniak/arospkg' }}
-          ref: ${{ vars.TOOLS_REF || '0f25cb65818ba180249cb06256db47a0faf2d09d' }}
+          ref: ${{ vars.TOOLS_REF || '59c2551ced707dbce6a0269a0edb40fb66db76ac' }}
           path: .tools
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -118,7 +118,7 @@ jobs:
         if: env.HAS_CHANNEL_KEYS == 'true'
         with:
           repository: ${{ vars.ENGINE_REPO || 'pomaros/apkg-fusion' }}
-          ref: ${{ vars.ENGINE_REF || '259379effe08fb63040c79275f66ba1953d2257f' }}
+          ref: ${{ vars.ENGINE_REF || '2452df400f234efec834b8b05a2bfa250eabbc1d' }}
           path: .engine
           persist-credentials: false
       - name: Build apkg 0.9
