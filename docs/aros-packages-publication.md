@@ -47,6 +47,8 @@ reason = "The author asked for it to be removed"
 
 `[[leave_out]]` applies to one archive too. Use it when apkg 0.9 refuses a few members and the program works without them: a build for another CPU beside the AROS one, original Amiga files the port never runs, a name that is not printable ASCII. Each path is exact, from the archive's top; a drawer takes everything in it. A name that is not UTF-8 is read as Latin-1, the AROS character set, so the byte E0 is written `\u00e0` (or `à`) and a backslash in a name `\\`. apkg 0.9 carries printable ASCII names only, so such a member can be left out but not renamed. When the program needs the members, as an emulator needs the Amiga programs it runs, list the archive as unsupported instead. The reason says what is left out and what stays.
 
+`[[leave_out]]` is an exception, not the goal. A later apkg is meant to carry such archives whole: files for another CPU that a program keeps but never runs as an AROS program, and names that are not ASCII. Until then, leave out as little as the program can do without.
+
 `[[unsupported]]` applies to one archive: a new archive for the same manifest is tried again, and fails the run until it is listed again or the problem is gone. `[[withdrawn]]` removes the package from one target's channel and keeps its manifest from being built there while the line stays. To remove a package from the catalogue, delete or exclude its manifest and add the `[[withdrawn]]` lines in the same pull request. The check on pull requests verifies the file's format.
 
 ## Going back
