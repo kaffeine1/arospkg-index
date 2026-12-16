@@ -14,7 +14,8 @@ A package leaves a channel in two ways only: a newer build of it replaces it, or
 | A catalogue rule keeps it out: a version apkg 0.9 cannot order and no `apkg_version` override, or a system package not yet in `system-packages.toml` | the earlier entry stays | warning |
 | The author's server does not deliver the archive (three attempts) | the earlier entry stays | warning |
 | The server delivers other bytes than the manifest names | nothing of them is used; the earlier entry stays if its parts are intact | error |
-| Any other problem: an unreadable manifest, an archive that cannot be built or rebuilt, programs for another CPU not listed as unsupported | the earlier entry stays | error |
+| `[[leave_out]]` names members of the manifest's archive | built without exactly those members; every other file keeps the author's bytes | note |
+| Any other problem: an unreadable manifest, an archive that cannot be built or rebuilt, programs for another CPU or names apkg 0.9 cannot carry that are not left out, a `[[leave_out]]` path the archive does not hold | the earlier entry stays | error |
 | A published package has no approved manifest any more and is not withdrawn | the entry stays | error |
 | `[[withdrawn]]` names the package and target | the entry is removed | note |
 
@@ -32,11 +33,19 @@ manifest = "potrace.x86_64.toml"
 sha256 = "<the archive's SHA-256, as in the manifest>"
 reason = "Potrace/mkbitmap is an i386 program in the x86_64 drawer; ..."
 
+[[leave_out]]
+manifest = "sploiner.i386.toml"
+sha256 = "<the archive's SHA-256, as in the manifest>"
+paths = ["sploiner/sploiner.amiga", "sploiner/sploiner.morphos"]
+reason = "the AmigaOS m68k and MorphOS PowerPC builds beside the AROS program sploiner.aros"
+
 [[withdrawn]]
 id = "example"
 target = "x86_64-aros-v11-native"
 reason = "The author asked for it to be removed"
 ```
+
+`[[leave_out]]` applies to one archive too. Use it when apkg 0.9 refuses a few members and the program works without them: a build for another CPU beside the AROS one, original Amiga files the port never runs, a name that is not printable ASCII. Each path is exact, from the archive's top; a drawer takes everything in it. A name that is not UTF-8 is read as Latin-1, the AROS character set, so the byte E0 is written `\u00e0` (or `à`) and a backslash in a name `\\`. apkg 0.9 carries printable ASCII names only, so such a member can be left out but not renamed. When the program needs the members, as an emulator needs the Amiga programs it runs, list the archive as unsupported instead. The reason says what is left out and what stays.
 
 `[[unsupported]]` applies to one archive: a new archive for the same manifest is tried again, and fails the run until it is listed again or the problem is gone. `[[withdrawn]]` removes the package from one target's channel and keeps its manifest from being built there while the line stays. To remove a package from the catalogue, delete or exclude its manifest and add the `[[withdrawn]]` lines in the same pull request. The check on pull requests verifies the file's format.
 
