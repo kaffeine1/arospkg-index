@@ -118,7 +118,7 @@ jobs:
         if: env.HAS_CHANNEL_KEYS == 'true'
         with:
           repository: ${{ vars.ENGINE_REPO || 'pomaros/apkg-fusion' }}
-          ref: ${{ vars.ENGINE_REF || '2452df400f234efec834b8b05a2bfa250eabbc1d' }}
+          ref: ${{ vars.ENGINE_REF || 'd0e7329f79917f4f9f13e42e1fb65608ceea7be3' }}
           path: .engine
           persist-credentials: false
       - name: Build apkg 0.9
