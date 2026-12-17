@@ -1,0 +1,34 @@
+# Checks that README.md still matches the apkg-pack release it names and this
+# repository: command options against apkg-pack's own --help, links, files,
+# and no hand-written package counts. Read-only; publishes nothing.
+name: readme
+on:
+  pull_request:
+    paths: ["README.md", "docs/**", "tests/**", ".github/workflows/readme.yml"]
+  push:
+    branches: [main]
+    paths: ["README.md", "docs/**", "tests/**", ".github/workflows/readme.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      APKG_PACK_TAG: apkg-pack-v0.3.0-rc1
+      APKG_PACK: apkg-pack-0.3.0-rc1.pyz
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download the apkg-pack the README names
+        run: |
+          mkdir -p "$RUNNER_TEMP/pack" && cd "$RUNNER_TEMP/pack"
+          base="https://github.com/tomaszstaniak/arospkg/releases/download/$APKG_PACK_TAG"
+          curl -fsSLO "$base/$APKG_PACK" -O "$base/SHA256SUMS"
+          grep " $APKG_PACK\$" SHA256SUMS | sha256sum -c -
+      - run: python3 tests/check_readme.py --apkg-pack "$RUNNER_TEMP/pack/$APKG_PACK" --online

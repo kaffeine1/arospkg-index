@@ -34,6 +34,8 @@ When the client cannot decide a requirement, it reports it as undetermined. The 
 
 All three are generated from the manifests, and a client must be able to rebuild its view from the manifests alone.
 
+The signed channels apkg 0.9 reads, on the branch `channel`, are made from the same manifests in the same run. [Publishing AROS Packages, and going back](aros-packages-publication.md) describes them.
+
 ## How pull requests are checked
 
 `.github/workflows/check.yml` runs on every pull request. It downloads each archive whose entry changed, within the client's limits, reviews it, and generates the catalogue files as a trial. A change to comments only reviews nothing. A pull request that edits `review/` or `history.json` fails. The check has no secrets and runs nothing from the pull request or the archive.

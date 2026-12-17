@@ -1,138 +1,147 @@
 # arospkg-index
 
-Package index for [arospkg](https://github.com/tomaszstaniak/arospkg), the AROS package manager.
+The catalogue of AROS Packages: one manifest per package build, and the catalogue files generated from them. AROS package managers read this repository to find out which programs exist, for which systems, and where to download them.
 
-This repository contains package manifests and the indexes generated from them. It doesn't host any software. Each archive is downloaded from where its author published it, usually [AROS Archives](https://archives.arosworld.org/) or a GitHub release.
+## Two catalogues from the same manifests
 
-The index lists 130 programs (2026-11-22). AROS Archives holds far more than that, and the index grows as packages are submitted. If you write or port AROS software, you can add yours.
+After every merge, the publish workflow makes two catalogues from the manifests in `manifests/`:
+
+- **For arospkg 0.8.x**, the current stable client (0.8.8): `index-v3.json` on this branch, `main`. `index-v2.json` and `index.json` are reduced copies for older clients.
+- **For apkg 0.9**: the signed AROS Packages channels on the branch [`channel`](https://github.com/tomaszstaniak/arospkg-index/tree/channel), one channel per AROS target. apkg 0.9 is built on the [apkg-fusion](https://github.com/pomaros/apkg-fusion) package engine. It is a release candidate and has no stable release yet.
+
+A package author submits one manifest and does not have to choose between them. The differences for users:
+
+| | arospkg 0.8.x | apkg 0.9 |
+|---|---|---|
+| Reads | `index-v3.json` on `main` | the channel for its target on the branch `channel` |
+| Integrity | size and SHA-256 of every archive | the same, plus a signed channel and signed packages |
+| Applications | yes | yes |
+| System packages (`kind = "system"`) | not listed | yes, after a separate review |
+
+## Where the archives come from
+
+No program is stored here. Each manifest names the address where the archive was published, such as [AROS Archives](https://archives.arosworld.org/) or the author's own release page, and records its size and SHA-256. The client downloads the archive from there and refuses a file that does not match both.
+
+The archives therefore live on many servers, each run by whoever published the program. If a file changes or disappears at its address, that version cannot be installed until the manifest is updated with a new revision or a new address.
+
+apkg 0.9 also downloads the author's ZIP or LHA file from that address. It turns it into its own signed package with a few small files kept on the branch `channel`, and checks the result against the signed channel entry before installing anything. Authors keep publishing ordinary archives and never sign anything themselves.
 
 ## Submitting a package
 
-You don't need to be part of this project, and your source code can stay private. Pack your program with `apkg-pack` (Python 3.11 or later, on macOS, Linux or Windows), upload the ZIP wherever you publish your releases, then run:
+You don't need to be part of this project, and your source code can stay private. You publish the archive wherever you already do, write a short manifest that describes it, and submit the manifest here.
+
+The tool for this is `apkg-pack`. Use the pre-release [apkg-pack 0.3.0-rc1](https://github.com/tomaszstaniak/arospkg/releases/tag/apkg-pack-v0.3.0-rc1): download `apkg-pack-0.3.0-rc1.pyz` and `SHA256SUMS` from that page, together with `example-app.toml` (an application) and `example-system.toml` (a system package) to start from. It needs Python 3.11 or later on macOS, Linux or Windows. `submit --dry-run` also needs Git, and `submit --pr` needs Git and the GitHub CLI (`gh`). The older stable apkg-pack 0.2.0 has neither `--manifest` nor `--screenshot`.
+
+If you already publish a ZIP or LHA file, for example on AROS Archives or Aminet, keep it as it is and write the manifest as a separate file. Check the two together, preview the submission, then submit:
 
 ```sh
-python3 apkg-pack.pyz submit <archive-url> --pr
+python3 apkg-pack-0.3.0-rc1.pyz check --manifest myapp.toml myapp.zip
+python3 apkg-pack-0.3.0-rc1.pyz submit <archive-url> --manifest myapp.toml --dry-run
+python3 apkg-pack-0.3.0-rc1.pyz submit <archive-url> --manifest myapp.toml --pr
 ```
 
-This downloads the archive, measures its size and SHA-256 and opens a pull request here from your GitHub account. It needs Git and the GitHub CLI. If you don't use the GitHub CLI, `submit --index <clone of this repository> --dry-run` writes the same entry to a file, which you can attach to an issue.
+`check` works offline and lists every problem with its fix. `submit` downloads the archive from its address and measures its size and SHA-256. With `--dry-run` it shows the catalogue entry and the pull request it would open, and writes and sends nothing. With `--pr` it opens that pull request from your GitHub account, through a fork if needed. If you don't use the GitHub CLI, open an issue in this repository and attach the output of `--dry-run`.
 
-The [authoring guide](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/authoring.md) explains how to install `apkg-pack` and describe a package.
+An archive made with `apkg-pack build` carries its manifest inside, and `submit` needs no `--manifest` for it.
 
-If you already publish a ZIP, for example on AROS Archives or Aminet, keep it as it is. Write the manifest as a separate file, check the two together and submit them:
+[Publish an existing archive in AROS Packages](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/aros-packages.md) explains these steps and system packages in more detail. The [authoring guide](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/authoring.md) covers building a new package from a drawer.
 
-```sh
-python3 apkg-pack.pyz check --manifest myapp.toml myapp.zip
-python3 apkg-pack.pyz submit <archive-url> --manifest myapp.toml --dry-run
-python3 apkg-pack.pyz submit <archive-url> --manifest myapp.toml --pr
+### What happens to a pull request
+
+Pull requests are checked automatically. The check downloads each changed archive, verifies its size and SHA-256, validates the manifest and the archive layout, and generates the catalogue files as a trial. A maintainer then reviews the submission. The merge is the approval: the catalogue for arospkg 0.8.x and the apkg 0.9 channels are published from it, and users see the package the next time they update.
+
+Nobody has to run your program before it is listed. Reports that you installed and started a listed package, with the system and the date, are welcome, and so are corrections: a broken URL, a wrong dependency or a compatibility problem can be reported in an issue or fixed in a pull request.
+
+## The manifest
+
+`apkg-pack init` writes a manifest for a drawer and asks for what it cannot read from it. This is `example-app.toml` from the apkg-pack release, for an application in its own drawer:
+
+```toml
+# Archive layout: MyApp/MyApp and MyApp.info at the top level.
+id              = "myapp"
+version         = "1.2"
+revision        = 1
+summary         = "Display a short welcome message"
+category        = "utility/misc"
+# license       = "MIT"  # Set this to your project license if known.
+kind            = "app"
+arch            = "x86_64"
+abi             = "v1"
+subdir          = "MyApp"
+icon            = "MyApp.info"
+depends         = []
+depends_checked = true
 ```
 
-[Publish an existing archive in AROS Packages](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/aros-packages.md) explains this, and system packages.
+`license` is optional. Give it when you know it: people see it before they install, and distributions use it to decide what they may put on an installation image. Other optional fields include `requires_system` for what the system must already provide (a library, for example), `[launch]` for how the program starts, and `post_install_notes` for notes shown after installation.
 
-Pull requests are checked automatically. The CI downloads the archive, verifies its size and SHA-256, validates the manifest and the archive layout, and checks that the indexes can be regenerated. A maintainer reviews the submission before merging, and users see the package the next time they update their index.
+Do not write `url`, `size`, `sha256` or `status`: `submit` fills them in from the uploaded archive, and the result is the file in `manifests/`. `apkg-pack check` tells you if anything else is missing.
 
-We don't have to run your program before it is listed.
-
-Corrections to existing packages are welcome too. If you find a broken URL, an incorrect dependency or a compatibility problem, open an issue or a pull request. So are reports that you installed and started a listed package, with the system and the date.
+The [metadata reference](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/metadata.md#the-fields-at-a-glance) describes every field and its limits, and the [packaging guide](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/packaging.md#4-the-manifest) has a longer example.
 
 ## Screenshots
 
-A package can have up to six screenshots. They belong to the application, not to one build of it, and live here as `gallery/<id>/1.png`, `2.png` and so on, with an optional `captions.txt` whose line N is the caption of `N.png`. `submit` puts them in place:
+A package can have up to six screenshots. They belong to the application, not to one build of it, and live here as `gallery/<id>/1.png`, `2.png` and so on, with an optional `captions.txt` whose line N is the caption of `N.png`. `submit` in apkg-pack 0.3.0-rc1 puts them in place:
 
 ```sh
-python3 apkg-pack.pyz submit <archive-url> --pr --screenshot main.png --caption "The main window"
+python3 apkg-pack-0.3.0-rc1.pyz submit <archive-url> --manifest myapp.toml --pr --screenshot main.png --caption "The main window" --screenshot prefs.png --caption "Settings"
 ```
 
-`--screenshot` needs an apkg-pack newer than 0.2.0. Until it is released, add the files to `gallery/<id>/` in a pull request by hand.
-
-Repeat `--screenshot` and `--caption` for more; the screenshots you give replace the ones the application had. Each is a PNG of at most 1280 x 800 pixels and 512 KiB, showing the program running on AROS; a caption is plain ASCII of at most 120 characters, without `"` or `\`. The check on the pull request applies these rules.
+Repeat `--screenshot` for each picture, in the order they are shown, and `--caption` for each caption, in the same order. The screenshots you give replace the ones the application already had. Each is a PNG of at most 1280 x 800 pixels and 512 KiB, showing the program running on AROS. A caption is plain ASCII of at most 120 characters, without `"` or `\`. `submit` and the check on the pull request apply the same rules. With an older apkg-pack, add the files to `gallery/<id>/` in a pull request by hand.
 
 Icons need nothing from you. When the icon of the program that `[launch]` names, or else the drawer icon, is a PNG icon, the catalogue takes it from the archive.
 
 After a merge the pictures are scaled and published on the branch `media`, and `index-v3.json` names them.
 
-## AROS Packages for apkg 0.9
-
-apkg 0.9 reads signed channels instead of `index-v3.json`. The publish workflow makes them from the same manifests, one channel per target, under the name AROS Packages. Each archive is built into apkg 0.9's package format and signed by this repository: authors keep publishing ZIP files and never sign anything. The channel metadata is on the branch `channel`, with the trust policy and the channel ids in `policy.json` and `channels.json`.
-
-No package archive is stored here. apkg 0.9 downloads the author's ZIP or LHA from the address in the manifest, as apkg 0.8 does, and builds the signed package from it with the small files in `<target>/upstream/` on the branch `channel`. If the author's file changes or disappears, that version cannot be installed until the manifest is updated.
-
-`apkg_version` in `overrides/` gives apkg 0.9 a version it can order (dotted numbers, optionally `-rcN`, `-testN` or `-previewN`, then `-rN`) when the manifest's `version` is not one, for example `0.9.0-preview1` for `v0.9.0b1`. apkg 0.8 keeps showing `version`.
-
-Applications are signed with a key that has no system permission, so apkg 0.9 never lets one write outside its own folder.
-
-If a new archive cannot be downloaded or built, the channel keeps the version it already has. A version leaves the channel only when a newer one replaces it or a maintainer withdraws it in `aros-packages.toml`, which also lists the few manifests apkg 0.9 cannot carry as they are, with the reasons. [Publishing AROS Packages, and going back](docs/aros-packages-publication.md) explains this for maintainers.
-
 ## System packages
 
-A manifest with `kind = "system"` installs files into the system itself, for example libraries or preferences, and only apkg 0.9 installs it. Such a package is signed with the system key, the only one with that permission. The check on the pull request prints every path it installs. A maintainer reads them and lists the exact archive, by its SHA-256, in `system-packages.toml`. Only then is it signed and published. A new version is reviewed again, and until then the channel keeps the previous one. System packages are not listed for apkg 0.8.
+A manifest with `kind = "system"` installs files into the system itself, for example commands, libraries or preferences, instead of a drawer of its own. `example-system.toml` in the apkg-pack release is a complete example. Only apkg 0.9 installs such a package. The catalogue for arospkg 0.8.x leaves it out, because those clients would unpack it into a drawer.
 
-## The package description
+System packages are reviewed separately from applications, archive by archive:
 
-`apkg-pack init` writes the description for you and asks for what it cannot read from the drawer. This is a complete one, for a Shell program:
+1. The check on the pull request lists every path the package installs, and fails while the archive is not yet listed in `system-packages.toml`.
+2. A maintainer reads every path and the configuration files the package keeps, then adds the archive to `system-packages.toml` with its exact SHA-256.
+3. Only then does the publish workflow sign it with the system key, the only key with permission to write into the system. Applications are signed with a key that has no such permission, so apkg 0.9 never lets an application write outside its own drawer.
 
-```toml
-id              = "fastfetch"
-version         = "2.70.0"
-revision        = 4
-summary         = "System information in the Shell, with the AROS logo"
-category        = "utility/misc"
-license         = "MIT"
-kind            = "app"
-arch            = "aarch64"
-abi             = "v1"
-subdir          = "Fastfetch"
-depends         = []
-depends_checked = true
+A new archive, including a new revision of the same version, is reviewed and listed again. Until then the channel keeps the previous one.
 
-[[requires_system]]
-type = "library"
-id   = "stdc.library"
+## Architecture and ABI
 
-[launch]
-executable = "fastfetch"
-mode       = "shell"
-```
+AROS has several incompatible binary targets. Every manifest names its target, and the package manager checks it before installation: an ABIv11 binary won't work on ABIv1, even if the archive extracts correctly.
 
-`id`, `version`, `summary`, `kind`, `arch`, `abi` and `subdir` are always needed, and so is an answer about `depends` and `requires_system`, even when it is "none". `revision`, `category`, `license`, `icon`, `post_install_notes` and `[launch]` are optional. `submit` adds `url`, `size`, `sha256` and `status` when it measures the uploaded archive, and the result is the file in `manifests/`.
+| `arch` | `abi` | System |
+|---|---|---|
+| `x86_64` | `v11` | ABIv11 distributions |
+| `x86_64` | `v1` | Mainline AROS x86_64 |
+| `aarch64` | `v1` | AROS on Raspberry Pi |
+| `i386` | `v0` | 32-bit ABIv0 distributions |
 
-The [metadata reference](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/metadata.md#the-fields-at-a-glance) describes every field and its limits. An archive that is already public and has no description inside can be listed with a hand-written manifest; the [packaging guide](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/packaging.md#4-the-manifest) has a complete example.
+arospkg 0.7.8 is the last client built for i386. The i386 entries stay in the catalogue.
 
-## Architecture and ABI support
-
-AROS has several incompatible binary targets:
-
-| `arch` | `abi` | System | Builds listed |
-|---|---|---|---|
-| `x86_64` | `v11` | ABIv11 distributions | 130 |
-| `x86_64` | `v1` | Mainline AROS | 18 |
-| `aarch64` | `v1` | AROS on Raspberry Pi | 20 |
-| `i386` | `v0` | 32-bit ABIv0 distributions | 41 |
-
-Every manifest names its target, so the package manager can check it before installation. An ABIv11 binary won't work on ABIv1, even if the archive extracts correctly.
-
-arospkg 0.7.8 is the last client built for i386. The i386 entries stay in the index.
-
-## Repository structure
+## Repository layout
 
 - `manifests/`: reviewed package manifests, one per package build.
 - `overrides/`: maintainer corrections to package metadata, where needed.
 - `runtime-tests/`: records of who installed and started which archive, on which system and when.
 - `gallery/`: screenshots, in one drawer per application id.
 - `system-packages.toml`: the system packages a maintainer has reviewed, each for one archive.
-- `aros-packages.toml`: what the AROS Packages channels leave out on purpose, and withdrawn packages.
+- `aros-packages.toml`: what the apkg 0.9 channels leave out on purpose, and withdrawn packages.
 - `review/` and `history.json`: results of the automatic review and first publication dates, written by the publish workflow.
-- `index-v3.json`: generated catalogue for apkg 0.6 and later.
-- `index-v2.json` and `index.json`: generated catalogues for older clients.
-- The branch `channel`: the generated AROS Packages channels for apkg 0.9.
+- `index-v3.json`: the catalogue for arospkg 0.6 and later, including 0.8.x.
+- `index-v2.json` and `index.json`: catalogues for older clients.
+- `docs/`: how entries are verified, and how maintainers publish and roll back the channels.
+- `tests/`: a check that the commands and links in this README still match apkg-pack and this repository.
+- The branch `channel`: the signed AROS Packages channels for apkg 0.9.
+- The branch `media`: scaled icons and screenshots.
 
-The indexes are generated from the manifests. Don't edit them, `review/` or `history.json` manually.
+The catalogue files, `review/` and `history.json` are generated. Don't edit them by hand.
 
-## Package verification
+## Verification
 
-Before a package is added, its archive is downloaded and inspected: contents, dependencies, file size and SHA-256. The client checks every download against the recorded size and hash and refuses a file that doesn't match.
+Before a package is listed, its archive is downloaded and inspected: contents, dependencies, file size and SHA-256. The client checks every download against the recorded size and hash and refuses a file that doesn't match.
 
 Being listed doesn't mean a package has been run. Where someone has installed and started an archive, `runtime-tests/` says on which system and when.
 
 Some packages need libraries that come with the system and not from another package. These are listed in `requires_system`; package dependencies use `depends`.
 
-The details are in [docs/verification.md](docs/verification.md).
+The details are in [docs/verification.md](docs/verification.md). For maintainers: [Publishing AROS Packages, and going back](docs/aros-packages-publication.md).
