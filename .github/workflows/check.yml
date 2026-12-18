@@ -32,7 +32,7 @@ jobs:
           # A test copy of this repository sets TOOLS_REPO/TOOLS_REF to test tools;
           # here they are unset and the pinned arospkg commit is used.
           repository: ${{ vars.TOOLS_REPO || 'tomaszstaniak/arospkg' }}
-          ref: ${{ vars.TOOLS_REF || '3ea4da3b184c4218ecd8a2f3ea0d45ba20302c50' }}
+          ref: ${{ vars.TOOLS_REF || 'af5067e2bdb14fda0a04329d9b6342da42435c53' }}
           path: .tools
           persist-credentials: false
       - uses: actions/setup-python@v5
