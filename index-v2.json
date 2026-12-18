@@ -7752,7 +7752,23 @@
           "abi"
         ]
       },
-      "runtime_tests": [],
+      "runtime_tests": [
+        {
+          "system": "AROS x86_64 ABIv1 nightly 20261208",
+          "arch": "x86_64",
+          "abi": "v1",
+          "machine": "QEMU (TCG)",
+          "date": "2026-12-18",
+          "result": "passed",
+          "checked": [
+            "install",
+            "verify",
+            "start",
+            "remove"
+          ],
+          "note": "apkg 0.8.8, local index and cached ZIP in RAM. Verified 16 files and Workbench start. Removal kept gameslist.csv and a user file."
+        }
+      ],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
       "updated": "2026-12-18"
@@ -7821,7 +7837,23 @@
           "abi"
         ]
       },
-      "runtime_tests": [],
+      "runtime_tests": [
+        {
+          "system": "AROS x86_64 ABIv11 2026.09",
+          "arch": "x86_64",
+          "abi": "v11",
+          "machine": "QEMU (TCG)",
+          "date": "2026-12-18",
+          "result": "passed",
+          "checked": [
+            "install",
+            "verify",
+            "start",
+            "remove"
+          ],
+          "note": "apkg 0.8.8, local index and cached ZIP in RAM. Verified 16 files and Workbench start. Removal kept gameslist.csv and a user file."
+        }
+      ],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
       "updated": "2026-12-18"
