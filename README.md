@@ -44,6 +44,8 @@ python3 apkg-pack-0.3.0-rc2.pyz submit <archive-url> --manifest myapp.toml --pr
 
 An archive made with `apkg-pack build` carries its manifest inside, and `submit` needs no `--manifest` for it.
 
+Before you submit, you can try the whole way on your own machines, with your own copy of the catalogue, your own keys and a test machine: [Test your package before you submit it](docs/test-your-package.md).
+
 [Publish an existing archive in AROS Packages](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/aros-packages.md) explains these steps and system packages in more detail. The [authoring guide](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/authoring.md) covers building a new package from a drawer.
 
 ### What happens to a pull request
