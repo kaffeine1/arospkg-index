@@ -263,6 +263,265 @@
       "updated": "2026-10-14"
     },
     {
+      "id": "amigram",
+      "version": "0.9",
+      "summary": "Telegram client with a native Intuition interface",
+      "arch": "aarch64",
+      "abi": "v1",
+      "category": "network/chat",
+      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-arm64-new-beta-0.9/Amigram-0.9-aros-arm64-new-apkg.zip",
+      "size": 1372393,
+      "sha256": "f429e833e71ba995b841a21dc6de9b0c0e2127285cef431401e970688a92be28",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Amigram",
+      "icon": "Amigram.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/telegram-amiga",
+      "license": "GPL-3.0-or-later; Noto Emoji glyphs Apache-2.0",
+      "post_install_notes": [
+        "Needs an AROS built on 2026-11-24 or later (current nightlies, AROS.games).",
+        "Start the network (AROSTCP) before Amigram, then sign in with the QR code or your phone number.",
+        "Update Amigram with PkgManager. The manuals are Manual-EN.txt and Manuale-IT.txt in its drawer."
+      ],
+      "launch": {
+        "executable": "Amigram",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-18",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-18",
+      "app_first_added": "2026-12-18",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "amigram",
+      "version": "0.9",
+      "summary": "Telegram client with a native Intuition interface",
+      "arch": "i386",
+      "abi": "v0",
+      "category": "network/chat",
+      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-i386-beta-0.9/Amigram-0.9-aros-i386-apkg.zip",
+      "size": 1267536,
+      "sha256": "cb30cb94f17e3d3462903efe5433ef7c151d7a231037eb48ce49661149784057",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "crt.library"
+        },
+        {
+          "type": "library",
+          "id": "stdlib.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Amigram",
+      "icon": "Amigram.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/telegram-amiga",
+      "license": "GPL-3.0-or-later; Noto Emoji glyphs Apache-2.0",
+      "post_install_notes": [
+        "Start the network (AROSTCP) before Amigram, then sign in with the QR code or your phone number.",
+        "Update Amigram with PkgManager. The manuals are Manual-EN.txt and Manuale-IT.txt in its drawer."
+      ],
+      "launch": {
+        "executable": "Amigram",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-18",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-18",
+      "app_first_added": "2026-12-18",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "amigram",
+      "version": "0.9",
+      "summary": "Telegram client with a native Intuition interface",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "network/chat",
+      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-x86_64-v1-beta-0.9/Amigram-0.9-aros-x86_64-v1-apkg.zip",
+      "size": 1408743,
+      "sha256": "2feedab9d7f7cb7d7463a86b957801dde7d8e2b680946656a727ca6cbb6a7b8e",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Amigram",
+      "icon": "Amigram.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/telegram-amiga",
+      "license": "GPL-3.0-or-later; Noto Emoji glyphs Apache-2.0",
+      "post_install_notes": [
+        "Needs an AROS built on 2026-11-24 or later (current nightlies, AROS.games).",
+        "Start the network (AROSTCP) before Amigram, then sign in with the QR code or your phone number.",
+        "Update Amigram with PkgManager. The manuals are Manual-EN.txt and Manuale-IT.txt in its drawer."
+      ],
+      "launch": {
+        "executable": "Amigram",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-18",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-18",
+      "app_first_added": "2026-12-18",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "amigram",
+      "version": "0.9",
+      "summary": "Telegram client with a native Intuition interface",
+      "arch": "x86_64",
+      "abi": "v11",
+      "category": "network/chat",
+      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-x86_64-beta-0.9/Amigram-0.9-aros-x86_64-apkg.zip",
+      "size": 1492890,
+      "sha256": "bb7d819188f8e52acbde803b79e1346d4ee030c8179d9677076b574247f2eea5",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "crt.library"
+        },
+        {
+          "type": "library",
+          "id": "stdlib.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Amigram",
+      "icon": "Amigram.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/telegram-amiga",
+      "license": "GPL-3.0-or-later; Noto Emoji glyphs Apache-2.0",
+      "post_install_notes": [
+        "For AROS One x86_64 and other ABIv11 systems.",
+        "Start the network (AROSTCP) before Amigram, then sign in with the QR code or your phone number.",
+        "Update Amigram with PkgManager. The manuals are Manual-EN.txt and Manuale-IT.txt in its drawer."
+      ],
+      "launch": {
+        "executable": "Amigram",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-18",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-18",
+      "app_first_added": "2026-12-18",
+      "updated": "2026-12-18"
+    },
+    {
       "id": "antiword",
       "version": "0.37",
       "summary": "Convert Word documents to TXT/PDF/PS",
@@ -4114,6 +4373,265 @@
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
       "updated": "2026-09-29"
+    },
+    {
+      "id": "edgesnap",
+      "version": "0.61",
+      "summary": "Tile windows by dragging them to an edge",
+      "arch": "aarch64",
+      "abi": "v1",
+      "category": "utility/workbench",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-arm64-new-apkg.zip",
+      "size": 195963,
+      "sha256": "3534fe8a08b8df27911bac91aa22235a48f4a69c6d8bb02c8d72b58426d74cd6",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "EdgeSnap",
+      "icon": "EdgeSnap.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/edgesnap",
+      "license": "MIT",
+      "post_install_notes": [
+        "For the Raspberry Pi AROS built on 2026-11-24 or later (Version exec.library FULL says).",
+        "Start EdgeSnap from its icon. Exchange's Show or the popkey opens the preferences.",
+        "To start it at every boot, add to S:User-Startup: Run >NIL: SYS:Packages/edgesnap/EdgeSnap",
+        "If an older EdgeSnap is in SYS:WBStartup (from its Install), remove that one first.",
+        "The manual is EdgeSnap.guide in the drawer."
+      ],
+      "launch": {
+        "executable": "EdgeSnap",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-18",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-18",
+      "app_first_added": "2026-12-18",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "edgesnap",
+      "version": "0.61",
+      "summary": "Tile windows by dragging them to an edge",
+      "arch": "i386",
+      "abi": "v0",
+      "category": "utility/workbench",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-i386-apkg.zip",
+      "size": 167035,
+      "sha256": "fb286aee32da62f5332ac19bd58506c4fa45e349cb5ec6ab742db5b61e834db4",
+      "depends": [],
+      "requires_system": [],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "EdgeSnap",
+      "icon": "EdgeSnap.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/edgesnap",
+      "license": "MIT",
+      "post_install_notes": [
+        "For the 32-bit AROS with ABI v0, as AROS One x86.",
+        "Start EdgeSnap from its icon. Exchange's Show or the popkey opens the preferences.",
+        "To start it at every boot, add to S:User-Startup: Run >NIL: SYS:Packages/edgesnap/EdgeSnap",
+        "If an older EdgeSnap is in SYS:WBStartup (from its Install), remove that one first.",
+        "The manual is EdgeSnap.guide in the drawer."
+      ],
+      "launch": {
+        "executable": "EdgeSnap",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-18",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-18",
+      "app_first_added": "2026-12-18",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "edgesnap",
+      "version": "0.61",
+      "summary": "Tile windows by dragging them to an edge",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "utility/workbench",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-x86_64-v1-apkg.zip",
+      "size": 189471,
+      "sha256": "1d86b918b4466ce4b473274ab0f75252423202c7aa8bb82b139337030c25f673",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "EdgeSnap",
+      "icon": "EdgeSnap.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/edgesnap",
+      "license": "MIT",
+      "post_install_notes": [
+        "For AROS x86_64 with ABIv1: current nightlies, AROS.games.",
+        "Start EdgeSnap from its icon. Exchange's Show or the popkey opens the preferences.",
+        "To start it at every boot, add to S:User-Startup: Run >NIL: SYS:Packages/edgesnap/EdgeSnap",
+        "If an older EdgeSnap is in SYS:WBStartup (from its Install), remove that one first.",
+        "The manual is EdgeSnap.guide in the drawer."
+      ],
+      "launch": {
+        "executable": "EdgeSnap",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-18",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-18",
+      "app_first_added": "2026-12-18",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "edgesnap",
+      "version": "0.61",
+      "summary": "Tile windows by dragging them to an edge",
+      "arch": "x86_64",
+      "abi": "v11",
+      "category": "utility/workbench",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-x86_64-apkg.zip",
+      "size": 324630,
+      "sha256": "7ceaa569d5084f7f6fe0db1bb40f5aeb7af5a2636a006a9426e60e20f50fec5d",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "crt.library"
+        },
+        {
+          "type": "library",
+          "id": "stdlib.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "EdgeSnap",
+      "icon": "EdgeSnap.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/edgesnap",
+      "license": "MIT",
+      "post_install_notes": [
+        "For AROS One x86_64 and other ABIv11 systems.",
+        "Start EdgeSnap from its icon. Exchange's Show or the popkey opens the preferences.",
+        "To start it at every boot, add to S:User-Startup: Run >NIL: SYS:Packages/edgesnap/EdgeSnap",
+        "If an older EdgeSnap is in SYS:WBStartup (from its Install), remove that one first.",
+        "The manual is EdgeSnap.guide in the drawer."
+      ],
+      "launch": {
+        "executable": "EdgeSnap",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-18",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-18",
+      "app_first_added": "2026-12-18",
+      "updated": "2026-12-18"
     },
     {
       "id": "eza",

@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "amigram",
+ "arch": "x86_64",
+ "abi": "v1",
+ "date": "2026-12-18",
+ "sha256": "2feedab9d7f7cb7d7463a86b957801dde7d8e2b680946656a727ca6cbb6a7b8e",
+ "size": 1408743,
+ "manifest_digest": "8fbc6803c668e05986e0a18f0f04e7cba6e9fe96f68ecd2610aceef99d2c2176",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 2610576,
+  "unpacked": 3986775,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "48 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 2610576 bytes (Amigram/Amigram), 3986775 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "1 ELF file(s) for x86_64"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}

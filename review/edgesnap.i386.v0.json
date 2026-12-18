@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "edgesnap",
+ "arch": "i386",
+ "abi": "v0",
+ "date": "2026-12-18",
+ "sha256": "fb286aee32da62f5332ac19bd58506c4fa45e349cb5ec6ab742db5b61e834db4",
+ "size": 167035,
+ "manifest_digest": "7ef04a49eb41b102bf0cfa05211f468d47c408b065f1e295ad2642b1b732414e",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 88204,
+  "unpacked": 325477,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "22 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 88204 bytes (EdgeSnap/edgesnap.library), 325477 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "3 ELF file(s) for i386"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}

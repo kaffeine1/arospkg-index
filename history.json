@@ -29,6 +29,34 @@
    "updated": "2026-10-14",
    "updated_commit": "969d233e4133"
   },
+  "amigram/aarch64/v1": {
+   "first_added": "2026-12-18",
+   "commit": "7d7286c735a0",
+   "archive": "f429e833e71ba995b841a21dc6de9b0c0e2127285cef431401e970688a92be28",
+   "updated": "2026-12-18",
+   "updated_commit": "7d7286c735a0"
+  },
+  "amigram/i386/v0": {
+   "first_added": "2026-12-18",
+   "commit": "7d7286c735a0",
+   "archive": "cb30cb94f17e3d3462903efe5433ef7c151d7a231037eb48ce49661149784057",
+   "updated": "2026-12-18",
+   "updated_commit": "7d7286c735a0"
+  },
+  "amigram/x86_64/v1": {
+   "first_added": "2026-12-18",
+   "commit": "7d7286c735a0",
+   "archive": "2feedab9d7f7cb7d7463a86b957801dde7d8e2b680946656a727ca6cbb6a7b8e",
+   "updated": "2026-12-18",
+   "updated_commit": "7d7286c735a0"
+  },
+  "amigram/x86_64/v11": {
+   "first_added": "2026-12-18",
+   "commit": "7d7286c735a0",
+   "archive": "bb7d819188f8e52acbde803b79e1346d4ee030c8179d9677076b574247f2eea5",
+   "updated": "2026-12-18",
+   "updated_commit": "7d7286c735a0"
+  },
   "antiword/i386/v0": {
    "first_added": "2026-10-03",
    "commit": "9c5cb008aded",
@@ -427,6 +455,34 @@
    "archive": "78791100a0f4376e108357ea98fd8b4db8da192b626f040c4023a2ed2ebe6f7f",
    "updated": "2026-09-29",
    "updated_commit": "baa0a498f774"
+  },
+  "edgesnap/aarch64/v1": {
+   "first_added": "2026-12-18",
+   "commit": "7d7286c735a0",
+   "archive": "3534fe8a08b8df27911bac91aa22235a48f4a69c6d8bb02c8d72b58426d74cd6",
+   "updated": "2026-12-18",
+   "updated_commit": "7d7286c735a0"
+  },
+  "edgesnap/i386/v0": {
+   "first_added": "2026-12-18",
+   "commit": "7d7286c735a0",
+   "archive": "fb286aee32da62f5332ac19bd58506c4fa45e349cb5ec6ab742db5b61e834db4",
+   "updated": "2026-12-18",
+   "updated_commit": "7d7286c735a0"
+  },
+  "edgesnap/x86_64/v1": {
+   "first_added": "2026-12-18",
+   "commit": "7d7286c735a0",
+   "archive": "1d86b918b4466ce4b473274ab0f75252423202c7aa8bb82b139337030c25f673",
+   "updated": "2026-12-18",
+   "updated_commit": "7d7286c735a0"
+  },
+  "edgesnap/x86_64/v11": {
+   "first_added": "2026-12-18",
+   "commit": "7d7286c735a0",
+   "archive": "7ceaa569d5084f7f6fe0db1bb40f5aeb7af5a2636a006a9426e60e20f50fec5d",
+   "updated": "2026-12-18",
+   "updated_commit": "7d7286c735a0"
   },
   "eza/aarch64/v1": {
    "first_added": "2026-11-14",
@@ -1625,6 +1681,10 @@
    "first_added": "2026-09-29",
    "commit": "baa0a498f774"
   },
+  "amigram": {
+   "first_added": "2026-12-18",
+   "commit": "7d7286c735a0"
+  },
   "antiword": {
    "first_added": "2026-09-19",
    "commit": "206e013c694d"
@@ -1744,6 +1804,10 @@
   "dose2": {
    "first_added": "2026-09-29",
    "commit": "baa0a498f774"
+  },
+  "edgesnap": {
+   "first_added": "2026-12-18",
+   "commit": "7d7286c735a0"
   },
   "eza": {
    "first_added": "2026-11-14",

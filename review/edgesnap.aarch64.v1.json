@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "edgesnap",
+ "arch": "aarch64",
+ "abi": "v1",
+ "date": "2026-12-18",
+ "sha256": "3534fe8a08b8df27911bac91aa22235a48f4a69c6d8bb02c8d72b58426d74cd6",
+ "size": 195963,
+ "manifest_digest": "739bfafb3dea7085abcba3f19bd06d92c6db3f1d476b36e6cfcd7b25e1433ad3",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 138352,
+  "unpacked": 471763,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "22 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 138352 bytes (EdgeSnap/EdgeSnap), 471763 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "3 ELF file(s) for aarch64"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}
