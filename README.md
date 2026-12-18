@@ -30,14 +30,14 @@ apkg 0.9 also downloads the author's ZIP or LHA file from that address. It turns
 
 You don't need to be part of this project, and your source code can stay private. You publish the archive wherever you already do, write a short manifest that describes it, and submit the manifest here.
 
-The tool for this is `apkg-pack`. Use the pre-release [apkg-pack 0.3.0-rc1](https://github.com/tomaszstaniak/arospkg/releases/tag/apkg-pack-v0.3.0-rc1): download `apkg-pack-0.3.0-rc1.pyz` and `SHA256SUMS` from that page, together with `example-app.toml` (an application) and `example-system.toml` (a system package) to start from. It needs Python 3.11 or later on macOS, Linux or Windows. `submit --dry-run` also needs Git, and `submit --pr` needs Git and the GitHub CLI (`gh`). The older stable apkg-pack 0.2.0 has neither `--manifest` nor `--screenshot`.
+The tool for this is `apkg-pack`. Use the pre-release [apkg-pack 0.3.0-rc2](https://github.com/tomaszstaniak/arospkg/releases/tag/apkg-pack-v0.3.0-rc2): download `apkg-pack-0.3.0-rc2.pyz` and `SHA256SUMS` from that page, together with `example-app.toml` (an application) and `example-system.toml` (a system package) to start from. It needs Python 3.11 or later on macOS, Linux or Windows. `submit --dry-run` also needs Git, and `submit --pr` needs Git and the GitHub CLI (`gh`). The older stable apkg-pack 0.2.0 has neither `--manifest` nor `--screenshot`.
 
 If you already publish a ZIP or LHA file, for example on AROS Archives or Aminet, keep it as it is and write the manifest as a separate file. Check the two together, preview the submission, then submit:
 
 ```sh
-python3 apkg-pack-0.3.0-rc1.pyz check --manifest myapp.toml myapp.zip
-python3 apkg-pack-0.3.0-rc1.pyz submit <archive-url> --manifest myapp.toml --dry-run
-python3 apkg-pack-0.3.0-rc1.pyz submit <archive-url> --manifest myapp.toml --pr
+python3 apkg-pack-0.3.0-rc2.pyz check --manifest myapp.toml myapp.zip
+python3 apkg-pack-0.3.0-rc2.pyz submit <archive-url> --manifest myapp.toml --dry-run
+python3 apkg-pack-0.3.0-rc2.pyz submit <archive-url> --manifest myapp.toml --pr
 ```
 
 `check` works offline and lists every problem with its fix. `submit` downloads the archive from its address and measures its size and SHA-256. With `--dry-run` it shows the catalogue entry and the pull request it would open, and writes and sends nothing. With `--pr` it opens that pull request from your GitHub account, through a fork if needed. If you don't use the GitHub CLI, open an issue in this repository and attach the output of `--dry-run`.
@@ -81,10 +81,10 @@ The [metadata reference](https://github.com/tomaszstaniak/arospkg/blob/main/docs
 
 ## Screenshots
 
-A package can have up to six screenshots. They belong to the application, not to one build of it, and live here as `gallery/<id>/1.png`, `2.png` and so on, with an optional `captions.txt` whose line N is the caption of `N.png`. `submit` in apkg-pack 0.3.0-rc1 puts them in place:
+A package can have up to six screenshots. They belong to the application, not to one build of it, and live here as `gallery/<id>/1.png`, `2.png` and so on, with an optional `captions.txt` whose line N is the caption of `N.png`. `submit` in apkg-pack 0.3.0-rc2 puts them in place:
 
 ```sh
-python3 apkg-pack-0.3.0-rc1.pyz submit <archive-url> --manifest myapp.toml --pr --screenshot main.png --caption "The main window" --screenshot prefs.png --caption "Settings"
+python3 apkg-pack-0.3.0-rc2.pyz submit <archive-url> --manifest myapp.toml --pr --screenshot main.png --caption "The main window" --screenshot prefs.png --caption "Settings"
 ```
 
 Repeat `--screenshot` for each picture, in the order they are shown, and `--caption` for each caption, in the same order. The screenshots you give replace the ones the application already had. Each is a PNG of at most 1280 x 800 pixels and 512 KiB, showing the program running on AROS. A caption is plain ASCII of at most 120 characters, without `"` or `\`. `submit` and the check on the pull request apply the same rules. With an older apkg-pack, add the files to `gallery/<id>/` in a pull request by hand.

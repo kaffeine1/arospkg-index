@@ -16,8 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      APKG_PACK_TAG: apkg-pack-v0.3.0-rc1
-      APKG_PACK: apkg-pack-0.3.0-rc1.pyz
+      APKG_PACK_TAG: apkg-pack-v0.3.0-rc2
+      APKG_PACK: apkg-pack-0.3.0-rc2.pyz
     steps:
       - uses: actions/checkout@v4
         with:
