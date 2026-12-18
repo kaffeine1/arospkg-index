@@ -71,6 +71,13 @@
    "updated": "2026-09-19",
    "updated_commit": "206e013c694d"
   },
+  "aos-linphone/x86_64/v1": {
+   "first_added": "2026-12-18",
+   "commit": "0aae23de1548",
+   "archive": "5a76a227868f1f9769442d4dd17e332ce261534e91de42f84ec2f1b98c753fde",
+   "updated": "2026-12-18",
+   "updated_commit": "0aae23de1548"
+  },
   "apotris/x86_64/v11": {
    "first_added": "2026-09-29",
    "commit": "baa0a498f774",
@@ -1688,6 +1695,10 @@
   "antiword": {
    "first_added": "2026-09-19",
    "commit": "206e013c694d"
+  },
+  "aos-linphone": {
+   "first_added": "2026-12-18",
+   "commit": "0aae23de1548"
   },
   "apotris": {
    "first_added": "2026-09-29",

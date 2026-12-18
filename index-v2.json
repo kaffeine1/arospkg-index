@@ -714,6 +714,80 @@
       "updated": "2026-09-19"
     },
     {
+      "id": "aos-linphone",
+      "version": "0.11",
+      "summary": "SIP phone with voice and video calls and text chat",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "network/chat",
+      "url": "https://github.com/jaszczurtd/aos-linphone/releases/download/v0.11/aos-linphone-0.11-aros-x86_64.zip",
+      "size": 14676862,
+      "sha256": "5a76a227868f1f9769442d4dd17e332ce261534e91de42f84ec2f1b98c753fde",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "bsdsocket.library",
+          "min_version": 4
+        },
+        {
+          "type": "library",
+          "id": "muimaster.library"
+        },
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "aos-linphone",
+      "icon": "aos-linphone.info",
+      "install": {},
+      "source": "https://github.com/jaszczurtd/aos-linphone",
+      "license": "AGPL-3.0-or-later",
+      "post_install_notes": [
+        "Requires an AROS mainline build from 2026-11-24 or later.",
+        "If upgrading a manual install, copy its aos-phone-data drawer next to the new aos-phone executable before starting it."
+      ],
+      "launch": {
+        "executable": "aos-phone",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-18",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-18",
+      "app_first_added": "2026-12-18",
+      "updated": "2026-12-18"
+    },
+    {
       "id": "apotris",
       "version": "4.2.0a",
       "summary": "Tetris-style block-stacking game",

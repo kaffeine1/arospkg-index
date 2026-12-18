@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "https://archives.arosworld.org/share/FULLINDEX.readme",
   "media_bundle": {
-    "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/icons-724fa5b3.zip",
-    "sha256": "724fa5b37f505d710db041abcc2e571c5aeaec88121917a79aebde6bdcd7cf12",
-    "size": 635819
+    "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/icons-9a50bc96.zip",
+    "sha256": "9a50bc961d8ae494858fbb20abe3d6cbc96e9bd0a586e30bbcd67dd90046c74a",
+    "size": 639975
   },
   "packages": [
     {
@@ -873,6 +873,96 @@
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/antiword/1a118427-icon-small.png",
           "sha256": "1a1184279873129dd15407a8866d6c6924123f1d654f00f5fd17e22a30e0849e",
           "size": 1505,
+          "width": 24,
+          "height": 24
+        }
+      }
+    },
+    {
+      "id": "aos-linphone",
+      "version": "0.11",
+      "summary": "SIP phone with voice and video calls and text chat",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "network/chat",
+      "url": "https://github.com/jaszczurtd/aos-linphone/releases/download/v0.11/aos-linphone-0.11-aros-x86_64.zip",
+      "size": 14676862,
+      "sha256": "5a76a227868f1f9769442d4dd17e332ce261534e91de42f84ec2f1b98c753fde",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "bsdsocket.library",
+          "min_version": 4
+        },
+        {
+          "type": "library",
+          "id": "muimaster.library"
+        },
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "aos-linphone",
+      "icon": "aos-linphone.info",
+      "install": {},
+      "source": "https://github.com/jaszczurtd/aos-linphone",
+      "license": "AGPL-3.0-or-later",
+      "post_install_notes": [
+        "Requires an AROS mainline build from 2026-11-24 or later.",
+        "If upgrading a manual install, copy its aos-phone-data drawer next to the new aos-phone executable before starting it."
+      ],
+      "launch": {
+        "executable": "aos-phone",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-18",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-18",
+      "app_first_added": "2026-12-18",
+      "updated": "2026-12-18",
+      "media": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aos-linphone/12045dc9-icon.png",
+          "sha256": "12045dc98c76e7c0448cdffb4d7be37590a250f75c58a9fb9b2e632d98470790",
+          "size": 2582,
+          "width": 64,
+          "height": 64
+        },
+        "icon_small": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aos-linphone/b64f170c-icon-small.png",
+          "sha256": "b64f170c9bc62e637c872d70a2dd55bfb5bf74b1decf6d4128e9a7e68cf03e2f",
+          "size": 1326,
           "width": 24,
           "height": 24
         }
