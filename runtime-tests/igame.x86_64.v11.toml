@@ -1,0 +1,10 @@
+[[test]]
+sha256 = "99c3ce930591655900ce68c16b79a8c7af351fcffc1991f5204387aa5c1d4cfe"
+date = "2026-12-18"
+system = "AROS x86_64 ABIv11 2026.09"
+arch = "x86_64"
+abi = "v11"
+machine = "QEMU (TCG)"
+result = "passed"
+checked = ["install", "verify", "start", "remove"]
+note = "apkg 0.8.8, local index and cached ZIP in RAM. Verified 16 files and Workbench start. Removal kept gameslist.csv and a user file."
