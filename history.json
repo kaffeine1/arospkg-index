@@ -729,6 +729,20 @@
    "updated": "2026-09-19",
    "updated_commit": "206e013c694d"
   },
+  "igame/x86_64/v1": {
+   "first_added": "2026-12-18",
+   "commit": "9426c1384015",
+   "archive": "35e955cb873f5e6e32f8d6bdc5f2f6864a1936e80741caceeca598e6a82e24d1",
+   "updated": "2026-12-18",
+   "updated_commit": "9426c1384015"
+  },
+  "igame/x86_64/v11": {
+   "first_added": "2026-12-18",
+   "commit": "9426c1384015",
+   "archive": "99c3ce930591655900ce68c16b79a8c7af351fcffc1991f5204387aa5c1d4cfe",
+   "updated": "2026-12-18",
+   "updated_commit": "9426c1384015"
+  },
   "imageoptim/aarch64/v1": {
    "first_added": "2026-12-06",
    "commit": "408b83ebf334",
@@ -1830,6 +1844,10 @@
   "iconmake": {
    "first_added": "2026-09-19",
    "commit": "206e013c694d"
+  },
+  "igame": {
+   "first_added": "2026-12-18",
+   "commit": "9426c1384015"
   },
   "imageoptim": {
    "first_added": "2026-12-06",

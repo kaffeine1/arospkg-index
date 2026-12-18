@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "igame",
+ "arch": "x86_64",
+ "abi": "v11",
+ "date": "2026-12-18",
+ "sha256": "99c3ce930591655900ce68c16b79a8c7af351fcffc1991f5204387aa5c1d4cfe",
+ "size": 124448,
+ "manifest_digest": "349425b319b43e0d42263ccb979645addd1bdcf65eb3b32addc76bc644274a78",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 216176,
+  "unpacked": 360130,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "22 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 216176 bytes (iGame/iGame), 360130 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "2 ELF file(s) for x86_64"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}
