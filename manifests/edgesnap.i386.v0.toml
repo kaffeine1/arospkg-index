@@ -1,0 +1,36 @@
+# Written by apkg-pack submit from the archive's .arospkg/manifest.toml.
+# Do not edit: a maintainer's change goes in overrides/edgesnap.i386.v0.toml, which
+# every later submission applies again.
+
+id              = "edgesnap"
+version         = "0.61"
+revision        = 1
+summary         = "Tile windows by dragging them to an edge"
+category        = "utility/workbench"
+license         = "MIT"
+kind            = "app"
+arch            = "i386"
+abi             = "v0"
+subdir          = "EdgeSnap"
+icon            = "EdgeSnap.info"
+depends         = []
+depends_checked = true
+post_install_notes = [
+  "For the 32-bit AROS with ABI v0, as AROS One x86.",
+  "Start EdgeSnap from its icon. Exchange's Show or the popkey opens the preferences.",
+  "To start it at every boot, add to S:User-Startup: Run >NIL: SYS:Packages/edgesnap/EdgeSnap",
+  "If an older EdgeSnap is in SYS:WBStartup (from its Install), remove that one first.",
+  "The manual is EdgeSnap.guide in the drawer.",
+]
+sha256          = "fb286aee32da62f5332ac19bd58506c4fa45e349cb5ec6ab742db5b61e834db4"
+size            = 167035
+status          = "approved"
+url             = "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-i386-apkg.zip"
+
+[source]
+repository = "https://github.com/kaffeine1/edgesnap"
+revision = "v0.61"
+
+[launch]
+executable = "EdgeSnap"
+mode = "workbench"
