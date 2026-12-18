@@ -1,0 +1,52 @@
+# Written by apkg-pack submit from the author's manifest, kept apart from the archive.
+# Do not edit: a maintainer's change goes in overrides/igame.x86_64.v1.toml, which
+# every later submission applies again.
+
+id              = "igame"
+version         = "2.6.1"
+revision        = 4
+summary         = "Unofficial AROS port of iGame: lists WHDLoad game archives and starts them in Amiberry"
+category        = "emulation/computer"
+license         = "GPL-3.0-or-later"
+kind            = "app"
+arch            = "x86_64"
+abi             = "v1"
+subdir          = "iGame"
+icon            = "iGame.info"
+depends         = []
+depends_checked = true
+config = [
+  "genres",
+  "igame.iff",
+  "logo.iff",
+  "iGame.info",
+]
+post_install_notes = [
+  "Unofficial port. iGame by Emmanuel Vasilakis and contributors; AROS port by Andrzej retrofaza Subocz; further work by Tomasz Staniak.",
+  "Games start through C:WHDLoad from the AROS ports collection (emulation/gamelauncher), which is not part of the nightly builds.",
+  "Enter C:WHDLoad as the emulator in Preferences / Settings. Games need hardware OpenGL to be playable.",
+  "Add your drawer of WHDLoad .lha files in Preferences / Repositories, then Actions / Scan Repositories.",
+]
+sha256          = "35e955cb873f5e6e32f8d6bdc5f2f6864a1936e80741caceeca598e6a82e24d1"
+size            = 130995
+status          = "approved"
+url             = "https://github.com/tomaszstaniak/aros-igame/releases/download/v2.6.1-r4/iGame-2.6.1-r4-aros-x86_64-abiv1-pc.zip"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[launch]
+executable = "iGame"
+mode = "workbench"
+
+[source]
+archive = "iGame-2.6.1-r4-source.zip"
