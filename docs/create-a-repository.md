@@ -17,10 +17,10 @@ repository for you instead
 an HTTPS server for the result. The commands below were run on Linux and
 macOS.
 
-**Download**
-[apkg-pack-0.3.0-rc2.pyz](https://github.com/tomaszstaniak/arospkg/releases/download/apkg-pack-v0.3.0-rc2/apkg-pack-0.3.0-rc2.pyz),
-the tool that writes manifests. Your programs are ZIP or LHA files at
-HTTPS addresses, here `https://example.org/myapp.zip`.
+**Download** nothing beyond the arospkg sources below: they hold
+apkg-pack, the tool that writes manifests, and the channel tools. Your
+programs are ZIP or LHA files at HTTPS addresses, here
+`https://example.org/myapp.zip`.
 
 **Do**
 
@@ -28,11 +28,12 @@ HTTPS addresses, here `https://example.org/myapp.zip`.
 git clone https://github.com/tomaszstaniak/arospkg
 make -C arospkg/engine build/apkg
 mkdir -p myrepo/manifests
-python3 apkg-pack-0.3.0-rc2.pyz init myapp.zip
-python3 apkg-pack-0.3.0-rc2.pyz submit https://example.org/myapp.zip --manifest myapp.arospkg.toml --index myrepo
+python3 arospkg/tools/apkg-pack init myapp.zip
+python3 arospkg/tools/apkg-pack submit https://example.org/myapp.zip --manifest myapp.arospkg.toml --index myrepo
 bash arospkg/tools/make-channel-keys.sh arospkg/engine mykeys > /dev/null
+curl -L -o aros-packages.json https://apkg.cc/packages/policy-apps.json
 python3 arospkg/tools/mkchannel.py --index myrepo --engine-source arospkg/engine \
-    --keys mykeys --out mychannels
+    --keys mykeys --out mychannels --also-trust aros-packages.json
 ```
 
 `init` asks for what it cannot read from the archive. `submit --index`
@@ -59,28 +60,14 @@ can be downloaded.
 
 `SYS:Packages`, as apkg 1.0's Install sets it up, trusts only AROS
 Packages. apkg refuses a channel it does not trust (status 12), so first
-give `SYS:Packages` a trust policy that names both. On your computer, in
-the drawer with `mychannels/`:
+give `SYS:Packages` the trust policy that names both:
+`mychannels/policy-combined.json`, which `mkchannel.py --also-trust`
+wrote.
 
-```sh
-curl -L -o aros-packages.json https://apkg.cc/packages/policy-apps.json
-python3 - aros-packages.json mychannels/policy-apps.json > policy-both.json <<'PY'
-import json, sys
-merged = json.load(open(sys.argv[1]))
-for f in sys.argv[2:]:
-    for kind in ('authorities', 'channels'):
-        have = {e['id'] for e in merged['body'][kind]}
-        merged['body'][kind] += [e for e in json.load(open(f))['body'][kind] if e['id'] not in have]
-for kind in ('authorities', 'channels'):
-    merged['body'][kind].sort(key=lambda e: e['id'])
-sys.stdout.write(json.dumps(merged, sort_keys=True, separators=(',', ':')))
-PY
-```
-
-Copy `policy-both.json` to AROS, for example to `RAM:`, and in a Shell:
+Copy `policy-combined.json` to AROS, for example to `RAM:`, and in a Shell:
 
 ```text
-apkg policy SYS:Packages RAM:policy-both.json
+apkg policy SYS:Packages RAM:policy-combined.json
 ```
 
 It lists the keys it will trust and prints the command to confirm, with
