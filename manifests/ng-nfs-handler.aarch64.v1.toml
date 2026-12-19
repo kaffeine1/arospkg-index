@@ -1,0 +1,35 @@
+# Written by apkg-pack submit from the archive's .arospkg/manifest.toml.
+# Do not edit: a maintainer's change goes in overrides/ng-nfs-handler.aarch64.v1.toml, which
+# every later submission applies again.
+
+id              = "ng-nfs-handler"
+version         = "1.2.5"
+revision        = 1
+summary         = "NFSv3 client filesystem: mount NFS exports as AmigaDOS volumes"
+category        = "driver/filesystem"
+license         = "LGPL-2.1"
+kind            = "app"
+arch            = "aarch64"
+abi             = "v1"
+subdir          = "NG-nfs-handler"
+icon            = "NG-nfs-handler.info"
+depends         = []
+depends_checked = true
+post_install_notes = [
+  "For the Raspberry Pi AROS built on 2026-11-24 or later.",
+  "Start NFSPrefs from the drawer: it finds the servers, lists their exports, mounts them",
+  "and saves mountlists. It uses the handler and NFSDismount of this drawer.",
+  "Start your TCP/IP stack before mounting. The manual is in Docs.",
+]
+sha256          = "37da906ee71d0e9f4bfc41bbc24479ebd6d8a53868adccc3ce961bc8e0080473"
+size            = 402783
+status          = "approved"
+url             = "https://github.com/kaffeine1/ng-nfs-handler/releases/download/v1.2.5-aros.2/NG-nfs-handler-1.2.5-aarch64-new-apkg.zip"
+
+[source]
+repository = "https://github.com/kaffeine1/ng-nfs-handler"
+revision = "v1.2.5-aros.2"
+
+[launch]
+executable = "NFSPrefs"
+mode = "workbench"
