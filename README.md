@@ -1,17 +1,19 @@
 # arospkg-index
 
-The catalogue of AROS Packages: one manifest per package build, and the catalogue files generated from them. AROS package managers read this repository to find out which programs exist, for which systems, and where to download them.
+The catalogue of AROS Packages: one manifest per package build, and the catalogue files generated from them. apkg and PkgManager read it to find out which programs exist, for which systems, and where to download them.
+
+This page is for application authors who want their program in AROS Packages, and for anyone who wants to know what the catalogue holds. To install programs, use [apkg 1.0 or arospkg 0.8.8](https://github.com/tomaszstaniak/arospkg#downloads).
 
 ## Two catalogues from the same manifests
 
 After every merge, the publish workflow makes two catalogues from the manifests in `manifests/`:
 
-- **For arospkg 0.8.x**, the current stable client (0.8.8): `index-v3.json` on this branch, `main`. `index-v2.json` and `index.json` are reduced copies for older clients.
-- **For apkg 0.9**: the signed AROS Packages channels on the branch [`channel`](https://github.com/tomaszstaniak/arospkg-index/tree/channel), one channel per AROS target. apkg 0.9 is built on the [apkg-fusion](https://github.com/pomaros/apkg-fusion) package engine. It is a release candidate and has no stable release yet.
+- **For apkg 1.0** (AROS x86_64 ABIv1: mainline AROS and the AROS Snapshots): the signed AROS Packages channels on the branch [`channel`](https://github.com/tomaszstaniak/arospkg-index/tree/channel), one channel per AROS target, served at `https://apkg.cc/packages/<target>`.
+- **For arospkg 0.8.x** (0.8.8, for ABIv11 distributions and the other targets it supports): `index-v3.json` on this branch, `main`. `index-v2.json` and `index.json` are reduced copies for older clients. They keep being published.
 
-A package author submits one manifest and does not have to choose between them. The differences for users:
+A package author submits one manifest and does not have to choose between them. The differences:
 
-| | arospkg 0.8.x | apkg 0.9 |
+| | arospkg 0.8.x | apkg 1.0 |
 |---|---|---|
 | Reads | `index-v3.json` on `main` | the channel for its target on the branch `channel` |
 | Integrity | size and SHA-256 of every archive | the same, plus a signed channel and signed packages |
@@ -24,7 +26,7 @@ No program is stored here. Each manifest names the address where the archive was
 
 The archives therefore live on many servers, each run by whoever published the program. If a file changes or disappears at its address, that version cannot be installed until the manifest is updated with a new revision or a new address.
 
-apkg 0.9 also downloads the author's ZIP or LHA file from that address. It turns it into its own signed package with a few small files kept on the branch `channel`, and checks the result against the signed channel entry before installing anything. Authors keep publishing ordinary archives and never sign anything themselves.
+apkg 1.0 also downloads the author's ZIP or LHA file from that address. It turns it into its own signed package with a few small files kept on the branch `channel`, and checks the result against the signed channel entry before installing anything. Authors keep publishing ordinary archives and never sign anything themselves.
 
 ## Submitting a package
 
@@ -50,7 +52,7 @@ Before you submit, you can try the whole way on your own machines, with your own
 
 ### What happens to a pull request
 
-Pull requests are checked automatically. The check downloads each changed archive, verifies its size and SHA-256, validates the manifest and the archive layout, and generates the catalogue files as a trial. A maintainer then reviews the submission. The merge is the approval: the catalogue for arospkg 0.8.x and the apkg 0.9 channels are published from it, and users see the package the next time they update.
+Pull requests are checked automatically. The check downloads each changed archive, verifies its size and SHA-256, validates the manifest and the archive layout, and generates the catalogue files as a trial. A maintainer then reviews the submission. The merge is the approval: the apkg 1.0 channels and the catalogue for arospkg 0.8.x are published from it, and users see the package the next time they update.
 
 Nobody has to run your program before it is listed. Reports that you installed and started a listed package, with the system and the date, are welcome, and so are corrections: a broken URL, a wrong dependency or a compatibility problem can be reported in an issue or fixed in a pull request.
 
@@ -97,13 +99,13 @@ After a merge the pictures are scaled and published on the branch `media`, and `
 
 ## System packages
 
-A manifest with `kind = "system"` installs files into the system itself, for example commands, libraries or preferences, instead of a drawer of its own. `example-system.toml` in the apkg-pack release is a complete example. Only apkg 0.9 installs such a package. The catalogue for arospkg 0.8.x leaves it out, because those clients would unpack it into a drawer.
+A manifest with `kind = "system"` installs files into the system itself, for example commands, libraries or preferences, instead of a drawer of its own. `example-system.toml` in the apkg-pack release is a complete example. Only apkg 1.0 installs such a package. The catalogue for arospkg 0.8.x leaves it out, because those clients would unpack it into a drawer.
 
 System packages are reviewed separately from applications, archive by archive:
 
 1. The check on the pull request lists every path the package installs, and fails while the archive is not yet listed in `system-packages.toml`.
 2. A maintainer reads every path and the configuration files the package keeps, then adds the archive to `system-packages.toml` with its exact SHA-256.
-3. Only then does the publish workflow sign it with the system key, the only key with permission to write into the system. Applications are signed with a key that has no such permission, so apkg 0.9 never lets an application write outside its own drawer.
+3. Only then does the publish workflow sign it with the system key, the only key with permission to write into the system. Applications are signed with a key that has no such permission, so apkg 1.0 never lets an application write outside its own drawer.
 
 A new archive, including a new revision of the same version, is reviewed and listed again. Until then the channel keeps the previous one.
 
@@ -127,13 +129,13 @@ arospkg 0.7.8 is the last client built for i386. The i386 entries stay in the ca
 - `runtime-tests/`: records of who installed and started which archive, on which system and when.
 - `gallery/`: screenshots, in one drawer per application id.
 - `system-packages.toml`: the system packages a maintainer has reviewed, each for one archive.
-- `aros-packages.toml`: what the apkg 0.9 channels leave out on purpose, and withdrawn packages.
+- `aros-packages.toml`: what the apkg 1.0 channels leave out on purpose, and withdrawn packages.
 - `review/` and `history.json`: results of the automatic review and first publication dates, written by the publish workflow.
 - `index-v3.json`: the catalogue for arospkg 0.6 and later, including 0.8.x.
 - `index-v2.json` and `index.json`: catalogues for older clients.
 - `docs/`: how entries are verified, and how maintainers publish and roll back the channels.
 - `tests/`: a check that the commands and links in this README still match apkg-pack and this repository.
-- The branch `channel`: the signed AROS Packages channels for apkg 0.9.
+- The branch `channel`: the signed AROS Packages channels for apkg 1.0.
 - The branch `media`: scaled icons and screenshots.
 
 The catalogue files, `review/` and `history.json` are generated. Don't edit them by hand.

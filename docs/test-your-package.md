@@ -2,7 +2,7 @@
 
 You can try the whole way of your package on your own machines first: the
 manifest, the checks this repository runs on a pull request, the signed
-channel that apkg 0.9 reads, and the installation and update on AROS.
+channel that apkg 1.0 reads, and the installation and update on AROS.
 Nothing is sent to this repository, and nothing needs an account here.
 
 The steps below use only published tools. They are the same steps the
@@ -19,26 +19,28 @@ place of ours.
   the author's tool (`apkg-pack-0.3.0-rc2.pyz`, checksums in `SHA256SUMS`).
 - The catalogue's tools at the commit the catalogue uses: the file
   `.github/workflows/check.yml` of this repository names it as `TOOLS_REF`.
-- The apkg 0.9 engine, to sign a channel on Linux:
-  [apkg-fusion](https://github.com/pomaros/apkg-fusion), branch
-  `integration-0.9.0`, commit `d0e7329f79917f4f9f13e42e1fb65608ceea7be3`.
+- The apkg engine the catalogue signs with, to sign a channel on Linux:
+  `.github/workflows/publish.yml` of this repository names its repository
+  as `ENGINE_REPO` and its commit as `ENGINE_REF`. When `ENGINE_REPO` is
+  `tomaszstaniak/arospkg`, the engine is the drawer `engine/` of that
+  checkout: use it wherever `engine` appears below.
 - A place that serves files over HTTPS, or a drawer the test machine can
   read (a CD image or a shared disk is enough for a first test).
-- A test machine with AROS x86_64 ABIv1 and apkg 0.9 on it. apkg 0.9 is a
-  release candidate: until it has a download of its own, take `bin/apkg`
-  and `bin/PkgManager` from the
-  [Distribution Kit 0.9.0-rc2](https://github.com/tomaszstaniak/aros-snapshots/releases/tag/kit-0.9.0-rc2)
-  archive. The `C:apkg` of the public snapshots up to 20261213 is an
-  earlier engine; use the kit's for these tests.
+- A test machine with AROS x86_64 ABIv1 and apkg 1.0 on it: an AROS
+  Snapshot that comes with apkg set up, or a mainline nightly with the
+  [apkg 1.0 standalone archive](https://github.com/tomaszstaniak/arospkg#downloads)
+  installed. `apkg --version` says `apkg 1.0.0`. The `C:apkg` of the
+  snapshots up to 20261213 is an earlier engine; do not use it for these
+  tests.
 
 ## 1. The tools
 
 ```sh
 git clone https://github.com/tomaszstaniak/arospkg
 git -C arospkg checkout <TOOLS_REF>
-git clone -b integration-0.9.0 https://github.com/pomaros/apkg-fusion
-git -C apkg-fusion checkout d0e7329f79917f4f9f13e42e1fb65608ceea7be3
-make -C apkg-fusion build/apkg
+git clone https://github.com/<ENGINE_REPO> engine
+git -C engine checkout <ENGINE_REF>
+make -C engine build/apkg
 ```
 
 ## 2. Your own copy of the catalogue
@@ -93,8 +95,8 @@ Commit and run the check again.
 ## 4. Keys and a signed channel
 
 ```sh
-bash arospkg/tools/make-channel-keys.sh apkg-fusion mykeys > /dev/null
-python3 arospkg/tools/mkchannel.py --index myindex --engine-source apkg-fusion --keys mykeys \
+bash arospkg/tools/make-channel-keys.sh engine mykeys > /dev/null
+python3 arospkg/tools/mkchannel.py --index myindex --engine-source engine --keys mykeys \
     --out mychannels --only myapp
 ```
 

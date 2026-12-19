@@ -34,7 +34,7 @@ When the client cannot decide a requirement, it reports it as undetermined. The 
 
 All three are generated from the manifests, and a client must be able to rebuild its view from the manifests alone.
 
-The signed channels apkg 0.9 reads, on the branch `channel`, are made from the same manifests in the same run. [Publishing AROS Packages, and going back](aros-packages-publication.md) describes them.
+The signed channels apkg 1.0 reads, on the branch `channel`, are made from the same manifests in the same run. [Publishing AROS Packages, and going back](aros-packages-publication.md) describes them.
 
 ## How pull requests are checked
 
