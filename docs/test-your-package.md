@@ -54,12 +54,12 @@ git -C myindex checkout -b my-test
 
 ```sh
 python3 apkg-pack-0.3.0-rc2.pyz init myapp.zip
-python3 apkg-pack-0.3.0-rc2.pyz check --manifest myapp.toml myapp.zip
-python3 apkg-pack-0.3.0-rc2.pyz submit https://example.org/myapp.zip --manifest myapp.toml --index myindex
+python3 apkg-pack-0.3.0-rc2.pyz check --manifest myapp.arospkg.toml myapp.zip
+python3 apkg-pack-0.3.0-rc2.pyz submit https://example.org/myapp.zip --manifest myapp.arospkg.toml --index myindex
 ```
 
-`init` reads the archive you already publish and asks for what it cannot
-read from it. `submit` downloads the archive from its address, measures it
+`init` reads the archive you already publish, asks for what it cannot
+read from it and writes `myapp.arospkg.toml`. `submit` downloads the archive from its address, measures it
 and writes `myindex/manifests/<id>.<arch>.<abi>.toml`. Without `--pr`
 nothing leaves your machine.
 

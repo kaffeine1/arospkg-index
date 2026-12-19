@@ -4,6 +4,17 @@ The catalogue of AROS Packages: one manifest per package build, and the catalogu
 
 This page is for application authors who want their program in AROS Packages, and for anyone who wants to know what the catalogue holds. To install programs, use [apkg 1.0 or arospkg 0.8.8](https://github.com/tomaszstaniak/arospkg#downloads).
 
+## Which guide do I need?
+
+| I want to | Guide |
+|---|---|
+| install programs on my AROS | [Install apkg](https://github.com/tomaszstaniak/arospkg#install) |
+| add apkg to an AROS I build myself | [Add apkg to an existing AROS build](https://github.com/tomaszstaniak/arospkg/blob/main/docs/add-apkg-to-your-aros.md) |
+| make a distribution from a snapshot | [Build a distribution](https://github.com/tomaszstaniak/aros-snapshots/blob/main/kit/README.md#quick-start) |
+| ship updates of my distribution | [Publish an update](https://github.com/tomaszstaniak/aros-snapshots/blob/main/docs/publish-an-update.md) |
+| get my program into AROS Packages | [Publish an application](#submitting-a-package) |
+| run my own package repository | [Create a repository](docs/create-a-repository.md) |
+
 ## Two catalogues from the same manifests
 
 After every merge, the publish workflow makes two catalogues from the manifests in `manifests/`:
