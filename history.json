@@ -417,23 +417,23 @@
   "dockbar/aarch64/v1": {
    "first_added": "2026-11-05",
    "commit": "4eb69841dd88",
-   "archive": "f6f6b5d9ac520bdf56c93568a1fac3345b48d5febf9dff9c1a56c85807ea88ec",
-   "updated": "2026-11-25",
-   "updated_commit": "131e05716682"
+   "archive": "f15ede5c5c0551095b0b7c2cf78b068060e1a1b9df9224c550dea80bfc9fe06c",
+   "updated": "2026-12-19",
+   "updated_commit": "dbd08f21050b"
   },
   "dockbar/x86_64/v1": {
    "first_added": "2026-11-05",
    "commit": "4eb69841dd88",
-   "archive": "8550681d7a8c1f3d4229e3b515a84ec56711d7c394c92dac2af4ebab2e7a1087",
-   "updated": "2026-11-25",
-   "updated_commit": "086c4aba105a"
+   "archive": "c6be85259f4cc7dbf682e34741863982aa0a5d2ec5a91b7e1962014a1c6a6971",
+   "updated": "2026-12-19",
+   "updated_commit": "dbd08f21050b"
   },
   "dockbar/x86_64/v11": {
    "first_added": "2026-11-05",
    "commit": "4eb69841dd88",
-   "archive": "02f9b35be8f27f798108a95a34f1e3b7e384cafebdfbc2b32b9394e4ae81a27f",
-   "updated": "2026-11-17",
-   "updated_commit": "248e9a22bcdc"
+   "archive": "15a8ba8ca8d3f538946760abd00649dad37e06a22c02220da8f804c73a4894f7",
+   "updated": "2026-12-19",
+   "updated_commit": "dbd08f21050b"
   },
   "dosbox/i386/v0": {
    "first_added": "2026-10-03",

@@ -4,14 +4,15 @@
  "id": "dockbar",
  "arch": "x86_64",
  "abi": "v1",
- "date": "2026-11-25",
- "sha256": "8550681d7a8c1f3d4229e3b515a84ec56711d7c394c92dac2af4ebab2e7a1087",
- "size": 13398733,
- "manifest_digest": "29ccefaeb2d6a709778ef008ffba1f87a1809c3be9deccfc450e90e7e62a4e6e",
+ "date": "2026-12-19",
+ "sha256": "c6be85259f4cc7dbf682e34741863982aa0a5d2ec5a91b7e1962014a1c6a6971",
+ "size": 13399454,
+ "manifest_digest": "2edec2b7103f56768b5ebba46246160b2b4c06895eacee48758595451c0a9765",
  "result": "passed",
  "sizes": {
   "largest_member": 9629656,
-  "unpacked": 32343701
+  "unpacked": 32347031,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 9629656 bytes (Dockbar/Widgets/org.aros.weather/bin/x86_64-v1/WeatherProvider), 32343701 bytes unpacked"
+   "detail": "largest member 9629656 bytes (Dockbar/Widgets/org.aros.weather/bin/x86_64-v1/WeatherProvider), 32347031 bytes unpacked"
   },
   {
    "name": "paths",

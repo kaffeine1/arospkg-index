@@ -5720,14 +5720,14 @@
     },
     {
       "id": "dockbar",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "summary": "Dock with application groups, drawer panels, action widgets, Weather and Currency",
       "arch": "aarch64",
       "abi": "v1",
       "category": "utility/workbench",
-      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.1/Dockbar-0.7.1-aros-aarch64-abiv1-raspi.zip",
-      "size": 13695903,
-      "sha256": "f6f6b5d9ac520bdf56c93568a1fac3345b48d5febf9dff9c1a56c85807ea88ec",
+      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r1/Dockbar-0.7.2-r1-aros-aarch64-abiv1-raspi.zip",
+      "size": 13697477,
+      "sha256": "f15ede5c5c0551095b0b7c2cf78b068060e1a1b9df9224c550dea80bfc9fe06c",
       "depends": [],
       "replaces": [
         "dockbar-info-only"
@@ -5773,7 +5773,7 @@
       "license": "MIT; bundled parts keep their own licences, see NOTICES",
       "post_install_notes": [
         "Needs an AROS nightly of 2026-11-24 or later; for earlier nightlies use Dockbar 0.7.0 from the project page.",
-        "Raspberry Pi build, tested only under QEMU (raspi3b), not on a real Raspberry Pi.",
+        "Raspberry Pi build. This update has not been tested on physical hardware.",
         "Replaces dockbar-info-only, which is not continued. On its first start Dockbar copies docks.config, dock.pins and WidgetState from that drawer.",
         "Your docks (docks.config) and widget data (WidgetState) are kept in this drawer. apkg keeps them on upgrade and removal.",
         "To start Dockbar with the system, tick Start with Wanderer in its Preferences. Do not copy the program into SYS:WBStartup.",
@@ -5788,7 +5788,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-19",
         "checked": [
           "metadata",
           "download",
@@ -5802,24 +5802,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi AArch64 nightly 2026-11-24",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "start"
-          ],
-          "note": "0.7.1: apkg 0.8.4 installed it from a local index; dock with icons and clock from Workbench; widgets not opened"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-05",
       "app_first_added": "2026-11-05",
-      "updated": "2026-11-25",
+      "updated": "2026-12-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a7836a41-icon.png",
@@ -5839,14 +5825,14 @@
     },
     {
       "id": "dockbar",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "summary": "Dock with application groups, drawer panels, action widgets, Weather and Currency",
       "arch": "x86_64",
       "abi": "v1",
       "category": "utility/workbench",
-      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.1/Dockbar-0.7.1-aros-x86_64-abiv1-pc.zip",
-      "size": 13398733,
-      "sha256": "8550681d7a8c1f3d4229e3b515a84ec56711d7c394c92dac2af4ebab2e7a1087",
+      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r1/Dockbar-0.7.2-r1-aros-x86_64-abiv1-pc.zip",
+      "size": 13399454,
+      "sha256": "c6be85259f4cc7dbf682e34741863982aa0a5d2ec5a91b7e1962014a1c6a6971",
       "depends": [],
       "replaces": [
         "dockbar-info-only"
@@ -5907,7 +5893,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-19",
         "checked": [
           "metadata",
           "download",
@@ -5921,25 +5907,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 2026-11-24",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start"
-          ],
-          "note": "0.7.1: apkg 0.8.4 installed it from a local index; verify ok; dock with icons and clock from Workbench; widgets not run (no network)"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-05",
       "app_first_added": "2026-11-05",
-      "updated": "2026-11-25",
+      "updated": "2026-12-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a7836a41-icon.png",
@@ -5959,14 +5930,14 @@
     },
     {
       "id": "dockbar",
-      "version": "0.7.0",
+      "version": "0.7.2",
       "summary": "Dock with application groups, drawer panels, action widgets, Weather and Currency",
       "arch": "x86_64",
       "abi": "v11",
       "category": "utility/workbench",
-      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.0/Dockbar-0.7.0-aros-x86_64-abiv11-pc.zip",
-      "size": 10344922,
-      "sha256": "02f9b35be8f27f798108a95a34f1e3b7e384cafebdfbc2b32b9394e4ae81a27f",
+      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r1/Dockbar-0.7.2-r1-aros-x86_64-abiv11-pc.zip",
+      "size": 10345937,
+      "sha256": "15a8ba8ca8d3f538946760abd00649dad37e06a22c02220da8f804c73a4894f7",
       "depends": [],
       "replaces": [
         "dockbar-info-only"
@@ -6026,7 +5997,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "checked": [
           "metadata",
           "download",
@@ -6040,27 +6011,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-18",
-          "result": "passed",
-          "checked": [
-            "install",
-            "start",
-            "upgrade",
-            "remove",
-            "verify"
-          ],
-          "note": "apkg 0.7.8, local index; 0.6.2 installed and run, upgraded to these bytes, verify ok, WidgetState kept, 0.7.0 started; test system without network"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-05",
       "app_first_added": "2026-11-05",
-      "updated": "2026-11-17",
+      "updated": "2026-12-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a7836a41-icon.png",
