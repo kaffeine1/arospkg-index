@@ -1,0 +1,35 @@
+# Written by apkg-pack submit from the archive's .arospkg/manifest.toml.
+# Do not edit: a maintainer's change goes in overrides/ng-nfs-handler.i386.v0.toml, which
+# every later submission applies again.
+
+id              = "ng-nfs-handler"
+version         = "1.2.5"
+revision        = 1
+summary         = "NFSv3 client filesystem: mount NFS exports as AmigaDOS volumes"
+category        = "driver/filesystem"
+license         = "LGPL-2.1"
+kind            = "app"
+arch            = "i386"
+abi             = "v0"
+subdir          = "NG-nfs-handler"
+icon            = "NG-nfs-handler.info"
+depends         = []
+depends_checked = true
+post_install_notes = [
+  "For the 32-bit AROS with ABI v0, as AROS One x86.",
+  "Start NFSPrefs from the drawer: it finds the servers, lists their exports, mounts them",
+  "and saves mountlists. It uses the handler and NFSDismount of this drawer.",
+  "Start your TCP/IP stack before mounting. The manual is in Docs.",
+]
+sha256          = "e27fb6d644eed442c9b1f8df0b488651258ed9260b88692ea3a926c60c857eec"
+size            = 351411
+status          = "approved"
+url             = "https://github.com/kaffeine1/ng-nfs-handler/releases/download/v1.2.5-aros.2/NG-nfs-handler-1.2.5-i386-apkg.zip"
+
+[source]
+repository = "https://github.com/kaffeine1/ng-nfs-handler"
+revision = "v1.2.5-aros.2"
+
+[launch]
+executable = "NFSPrefs"
+mode = "workbench"
