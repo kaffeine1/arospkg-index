@@ -1,49 +1,15 @@
-# 0.7.1: Dockbar 0.7.0, its widgets and svgicon.library rebuilt with the SDK of the
-# Pi nightly 2026-11-24. The text below describes 0.7.0.
-# Dockbar 0.7.0 for AROS on Raspberry Pi (aarch64, mainline ABIv1), with SVG icons.
-# Our own program, published by its author as an asset of the GitHub
-# release v0.7.0 (one source commit for all three archives).
-# It carries libs/svgicon.library, which Dockbar opens as
-# PROGDIR:libs/svgicon.library, and the Weather widget (Widgets/org.aros.weather).
-# replaces: dockbar-info-only (0.5.1, the same program without svgicon.library)
-# is not continued. apkg 0.6 and later install this package, then remove
-# dockbar-info-only; the user's files stay in its drawer, and Dockbar copies
-# docks.config, dock.pins and WidgetState from there on its first start
-# (only into a drawer that has none of them yet). replaces implies the
-# conflict the two ids had in 0.5.1.
-# User data lives in the program drawer: PROGDIR:docks.config and
-# PROGDIR:WidgetState/. Neither is in the archive, so apkg keeps both on
-# upgrade and removal as files it did not install.
-# 0.7.0 adds the Currency widget (Widgets/org.aros.currency, exchange rates of
-# the European Central Bank) and cards a widget describes in its views.json.
-# 0.6.2 fixes "Could not launch provider" after an upgrade: Dockbar makes its
-# request drawer (WidgetState/.s-*) again when it is missing, as it was after
-# an apkg upgrade (before arospkg 0.7.6) while Dockbar ran.
-# 0.6.1 adds Start with Wanderer: a project icon SYS:WBStartup/Dockbar.info
-# whose default tool is the program in this drawer (written only on the
-# user's request). apkg does not install or remove it.
-# 0.6.0 adds the message port Dockbar.Widgets: other programs (AROS Capture)
-# install their own widget into Dockbar's Widgets drawer. Those widgets are
-# user files to apkg (not in the archive) and stay on upgrade and removal.
-# requires_system: the C runtime libraries the binaries open at start, and
-# muimaster and cybergraphics, which Dockbar opens. openurl.library (About
-# links) and bsdsocket.library (widget data) are optional and not listed.
-# installs_on, runs_on: apkg 0.7.8 installed 0.6.2 and upgraded it to these
-# bytes from a local index under QEMU raspi3b (nightly 2026-11-10, 2026-11-18);
-# 0.7.0 started from the upgraded drawer (runtime-tests/). The widgets were
-# opened on x86_64 only.
-# There is no system id for the Pi in installs_on and runs_on.
+# Dockbar includes Weather, Currency and svgicon.library. User settings and additional widgets stay in the application drawer on upgrade.
 
 status          = "approved"
 id              = "dockbar"
-version         = "0.7.1"
+version         = "0.7.2"
 revision        = 1
 summary         = "Dock with application groups, drawer panels, action widgets, Weather and Currency"
 category        = "utility/workbench"
 license         = "MIT; bundled parts keep their own licences, see NOTICES"
-url             = "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.1/Dockbar-0.7.1-aros-aarch64-abiv1-raspi.zip"
-size            = 13695903
-sha256          = "f6f6b5d9ac520bdf56c93568a1fac3345b48d5febf9dff9c1a56c85807ea88ec"
+url             = "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r1/Dockbar-0.7.2-r1-aros-aarch64-abiv1-raspi.zip"
+size            = 13697477
+sha256          = "f15ede5c5c0551095b0b7c2cf78b068060e1a1b9df9224c550dea80bfc9fe06c"
 kind            = "app"
 arch            = "aarch64"
 abi             = "v1"
@@ -59,7 +25,7 @@ does_not_run_on = []
 
 post_install_notes = [
   "Needs an AROS nightly of 2026-11-24 or later; for earlier nightlies use Dockbar 0.7.0 from the project page.",
-  "Raspberry Pi build, tested only under QEMU (raspi3b), not on a real Raspberry Pi.",
+  "Raspberry Pi build. This update has not been tested on physical hardware.",
   "Replaces dockbar-info-only, which is not continued. On its first start Dockbar copies docks.config, dock.pins and WidgetState from that drawer.",
   "Your docks (docks.config) and widget data (WidgetState) are kept in this drawer. apkg keeps them on upgrade and removal.",
   "To start Dockbar with the system, tick Start with Wanderer in its Preferences. Do not copy the program into SYS:WBStartup.",
@@ -89,8 +55,8 @@ id   = "cybergraphics.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-dockbar"
-revision   = "v0.7.1"
-built_with = "AROS raspi-aarch64 SDK of 2026-11-02 (mainline ABIv1), Clang 20.1.0"
+revision   = "v0.7.2-r1"
+built_with = "AROS aarch64 ABIv1 SDK 2026-11-24, Clang 20.1.0"
 
 [launch]
 executable = "Dockbar"
