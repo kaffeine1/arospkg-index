@@ -15,8 +15,8 @@ place of ours.
   Debian or Ubuntu: `apt install python3 git build-essential zlib1g-dev`).
   The channel tools do not work on macOS: the package builder refuses the
   extended attributes macOS adds to files.
-- [apkg-pack 0.3.0-rc2](https://github.com/tomaszstaniak/arospkg/releases/tag/apkg-pack-v0.3.0-rc2),
-  the author's tool (`apkg-pack-0.3.0-rc2.pyz`, checksums in `SHA256SUMS`).
+- [apkg-pack 0.3.0](https://github.com/tomaszstaniak/arospkg/releases/tag/apkg-pack-v0.3.0),
+  the author's tool (`apkg-pack-0.3.0.pyz`, checksums in `SHA256SUMS`).
 - The catalogue's tools at the commit the catalogue uses: the file
   `.github/workflows/check.yml` of this repository names it as `TOOLS_REF`.
 - The apkg engine the catalogue signs with, to sign a channel on Linux:
@@ -53,9 +53,9 @@ git -C myindex checkout -b my-test
 ## 3. The manifest, checked and submitted to your copy
 
 ```sh
-python3 apkg-pack-0.3.0-rc2.pyz init myapp.zip
-python3 apkg-pack-0.3.0-rc2.pyz check --manifest myapp.arospkg.toml myapp.zip
-python3 apkg-pack-0.3.0-rc2.pyz submit https://example.org/myapp.zip --manifest myapp.arospkg.toml --index myindex
+python3 apkg-pack-0.3.0.pyz init myapp.zip
+python3 apkg-pack-0.3.0.pyz check --manifest myapp.arospkg.toml myapp.zip
+python3 apkg-pack-0.3.0.pyz submit https://example.org/myapp.zip --manifest myapp.arospkg.toml --index myindex
 ```
 
 `init` reads the archive you already publish, asks for what it cannot

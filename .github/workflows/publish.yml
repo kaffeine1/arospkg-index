@@ -17,12 +17,13 @@
 # Icons are read from the archives a run downloads: the changed ones, or all
 # of them when it is started by hand with review_all.
 #
-# Then "AROS Packages", the signed channels apkg 0.9 reads, are made from
+# Then "AROS Packages", the signed channels apkg 1.0 reads, are made from
 # the same manifests (tools/publish_channel.py, tools/mkchannel.py): every
-# changed upstream archive is built into a PKG/1 archive with apkg-fusion's
-# own tools and signed. The archives themselves are not published: the
-# branch channel gets the signed metadata and, per archive, the small files
-# apkg 0.9 needs to write it again from the author's own ZIP or LHA, which it
+# changed upstream archive is built into a PKG/1 archive with the apkg
+# engine of the pinned arospkg commit and signed. The archives themselves
+# are not published: the branch channel gets the signed metadata and, per
+# archive, the small files apkg needs to write it again from the author's
+# own ZIP or LHA, which it
 # downloads from the address in the manifest. The keys come from the secret
 # APKG_PACKAGES_KEYS (tools/make-channel-keys.sh); without it that step says
 # so and does nothing, and the catalogue for apkg 0.8 is published as before.
@@ -87,7 +88,7 @@ jobs:
           # A test copy of this repository sets TOOLS_REPO/TOOLS_REF to test tools;
           # here they are unset and the pinned arospkg commit is used.
           repository: ${{ vars.TOOLS_REPO || 'tomaszstaniak/arospkg' }}
-          ref: ${{ vars.TOOLS_REF || 'af5067e2bdb14fda0a04329d9b6342da42435c53' }}
+          ref: ${{ vars.TOOLS_REF || '49b11db20dfef73da82307927ff9494889bc5dca' }}
           path: .tools
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -112,18 +113,12 @@ jobs:
         run: python3 .tools/tools/publish_index.py . --remote "https://github.com/${GITHUB_REPOSITORY}.git"
              --start "$GITHUB_SHA" ${BASE_REF:+--base "$BASE_REF"} --cache "$RUNNER_TEMP/archives" $REVIEW_ALL
              ${REVIEW_DATES_FROM:+--review-dates-from "$REVIEW_DATES_FROM"}
-      # apkg 0.9's engine and its tools, at a fixed commit, never from a pull
-      # request: they build and sign the channel's archives.
-      - uses: actions/checkout@v4
+      # apkg's engine comes with the tools: engine/ of the same pinned arospkg
+      # commit (.tools/engine), never from a pull request. It builds and
+      # signs the channel's archives.
+      - name: Build apkg
         if: env.HAS_CHANNEL_KEYS == 'true'
-        with:
-          repository: ${{ vars.ENGINE_REPO || 'pomaros/apkg-fusion' }}
-          ref: ${{ vars.ENGINE_REF || 'd0e7329f79917f4f9f13e42e1fb65608ceea7be3' }}
-          path: .engine
-          persist-credentials: false
-      - name: Build apkg 0.9
-        if: env.HAS_CHANNEL_KEYS == 'true'
-        run: sudo apt-get install -y zlib1g-dev && make -s -C .engine build/apkg
+        run: sudo apt-get install -y zlib1g-dev && make -s -C .tools/engine build/apkg
       - name: Publish the AROS Packages channels
         env:
           APKG_PACKAGES_KEYS: ${{ secrets.APKG_PACKAGES_KEYS }}
@@ -134,4 +129,4 @@ jobs:
           restore=()
           for r in $RESTORE; do restore+=(--restore "$r"); done
           python3 .tools/tools/publish_channel.py . --remote "https://github.com/${GITHUB_REPOSITORY}.git" \
-            --engine-source .engine --cache "$RUNNER_TEMP/channel-archives" "${restore[@]}"
+            --engine-source .tools/engine --cache "$RUNNER_TEMP/channel-archives" "${restore[@]}"
