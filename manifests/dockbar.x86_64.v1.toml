@@ -3,13 +3,13 @@
 status          = "approved"
 id              = "dockbar"
 version         = "0.7.2"
-revision        = 2
+revision        = 3
 summary         = "Dock with application groups, drawer panels, action widgets, Weather and Currency"
 category        = "utility/workbench"
 license         = "MIT; bundled parts keep their own licences, see NOTICES"
-url             = "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r2/Dockbar-0.7.2-r2-aros-x86_64-abiv1-pc.zip"
-size            = 13368370
-sha256          = "32d8366b60f816d692b7b2cbd5e209dff2fff3f259d0a4835df9eddab3e21463"
+url             = "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r3/Dockbar-0.7.2-r3-aros-x86_64-abiv1-pc.zip"
+size            = 13414928
+sha256          = "520ee657bffb1751b9c2b7f0c24e8149c050752f49ca49576a8d132b2382cec0"
 kind            = "app"
 arch            = "x86_64"
 abi             = "v1"
@@ -55,7 +55,7 @@ id   = "cybergraphics.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-dockbar"
-revision   = "v0.7.2-r2"
+revision   = "v0.7.2-r3"
 built_with = "AROS x86_64 ABIv1 SDK 2026-11-24, GCC 10.5.0"
 
 [launch]
