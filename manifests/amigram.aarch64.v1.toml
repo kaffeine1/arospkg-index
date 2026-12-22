@@ -3,11 +3,11 @@
 # every later submission applies again.
 
 id              = "amigram"
-version         = "0.9"
+version         = "1.0"
 revision        = 1
 summary         = "Telegram client with a native Intuition interface"
 category        = "network/chat"
-license         = "GPL-3.0-or-later; Noto Emoji glyphs Apache-2.0"
+license         = "GPL-3.0-or-later; Noto Emoji images Apache-2.0"
 kind            = "app"
 arch            = "aarch64"
 abi             = "v1"
@@ -18,12 +18,12 @@ depends_checked = true
 post_install_notes = [
   "Needs an AROS built on 2026-11-24 or later (current nightlies, AROS.games).",
   "Start the network (AROSTCP) before Amigram, then sign in with the QR code or your phone number.",
-  "Update Amigram with PkgManager. The manuals are Manual-EN.txt and Manuale-IT.txt in its drawer.",
+  "Update Amigram with PkgManager. The manuals are in its drawer, as text and as AmigaGuide (Help in the Amigram menu opens them).",
 ]
-sha256          = "f429e833e71ba995b841a21dc6de9b0c0e2127285cef431401e970688a92be28"
-size            = 1372393
+sha256          = "fba923f85a9bc7462a97f901d6b5e2a1b78e74c6e31cf1077f7361d160a09935"
+size            = 1515732
 status          = "approved"
-url             = "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-arm64-new-beta-0.9/Amigram-0.9-aros-arm64-new-apkg.zip"
+url             = "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-arm64-new-1.0/Amigram-1.0-aros-arm64-new-apkg.zip"
 
 [[requires_system]]
 type = "library"
@@ -39,7 +39,7 @@ id = "stdcio.library"
 
 [source]
 repository = "https://github.com/kaffeine1/telegram-amiga"
-revision = "aros-arm64-new-beta-0.9"
+revision = "aros-arm64-new-1.0"
 
 [launch]
 executable = "Amigram"
