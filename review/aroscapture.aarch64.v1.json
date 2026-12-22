@@ -4,14 +4,15 @@
  "id": "aroscapture",
  "arch": "aarch64",
  "abi": "v1",
- "date": "2026-11-25",
- "sha256": "317838b62d189b9016144ed0a42d495b550ec9fdcd34ba7532bf7cc2705563d8",
- "size": 790776,
- "manifest_digest": "d92e22fb92c7f54efafcbe9b33704e5f1313023da7741925a53f81a710838f15",
+ "date": "2026-12-22",
+ "sha256": "e10b8684d04f4f607c2a778542941d41ea393b6bb72ca1a1e9804712b80af377",
+ "size": 805371,
+ "manifest_digest": "70afde62e9580b8eb7a8c610534f51dbff8c149a4501fe2fc2564c1782dbb1bf",
  "result": "passed",
  "sizes": {
   "largest_member": 2901920,
-  "unpacked": 3282001
+  "unpacked": 3293068,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 2901920 bytes (AROSCapture/libs/svgicon.library), 3282001 bytes unpacked"
+   "detail": "largest member 2901920 bytes (AROSCapture/libs/svgicon.library), 3293068 bytes unpacked"
   },
   {
    "name": "paths",

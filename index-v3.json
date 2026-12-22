@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "https://archives.arosworld.org/share/FULLINDEX.readme",
   "media_bundle": {
-    "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/icons-9a50bc96.zip",
-    "sha256": "9a50bc961d8ae494858fbb20abe3d6cbc96e9bd0a586e30bbcd67dd90046c74a",
-    "size": 639975
+    "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/icons-faabf371.zip",
+    "sha256": "faabf3719bd9626b22963d8046d9639f6fb8582e3bd24be29bcb44d234db4ca5",
+    "size": 649260
   },
   "packages": [
     {
@@ -1453,9 +1453,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-capture/releases/download/v0.1.2/AROSCapture-0.1.2-aros-aarch64-abiv1-raspi.zip",
-      "size": 790776,
-      "sha256": "317838b62d189b9016144ed0a42d495b550ec9fdcd34ba7532bf7cc2705563d8",
+      "url": "https://github.com/tomaszstaniak/aros-capture/releases/download/v0.1.2-r2/AROSCapture-0.1.2-r2-aros-aarch64-abiv1-raspi.zip",
+      "size": 805371,
+      "sha256": "e10b8684d04f4f607c2a778542941d41ea393b6bb72ca1a1e9804712b80af377",
       "depends": [],
       "recommends": [
         {
@@ -1501,7 +1501,7 @@
       "subdir": "AROSCapture",
       "icon": "AROSCapture.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-capture",
       "license": "MIT; bundled parts keep their own licences, see NOTICES",
       "post_install_notes": [
@@ -1517,7 +1517,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -1531,38 +1531,22 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi AArch64 nightly 2026-11-24",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start",
-            "run"
-          ],
-          "note": "0.1.2: apkg 0.8.4 installed it from a local index; verify ok; from Workbench the whole screen captured and the editor opened; nothing saved"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-06",
       "app_first_added": "2026-11-06",
-      "updated": "2026-11-25",
+      "updated": "2026-12-22",
       "media": {
         "icon": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aroscapture/04d922dc-icon.png",
-          "sha256": "04d922dcbc2de300be0155d92a1deb49fbf8f60571c1f174d3444052d750d01b",
-          "size": 2295,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aroscapture/952c8076-icon.png",
+          "sha256": "952c8076a50f995fc1fe3af7c71ee2e47755363dd5c1ba336d74c29bdb480a28",
+          "size": 6390,
           "width": 64,
           "height": 64
         },
         "icon_small": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aroscapture/cbbc2f1f-icon-small.png",
-          "sha256": "cbbc2f1f2e87f7e8e29366cf0e6eb79bc7bb95a1bc4963a2cc36ca872f2459ab",
-          "size": 936,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aroscapture/1488d1a0-icon-small.png",
+          "sha256": "1488d1a01b6d948c5beeae25c475fe3f551869141fdac240c13bb05fd3b06b8b",
+          "size": 1824,
           "width": 24,
           "height": 24
         }
@@ -1570,14 +1554,14 @@
     },
     {
       "id": "aroscapture",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Screenshot tool: area capture, markup editor, PNG, clipboard, drag to drawers, Shell commands",
       "arch": "x86_64",
       "abi": "v11",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-capture/releases/download/v0.1.1/AROSCapture-0.1.1-aros-x86_64-abiv11-pc.zip",
-      "size": 709071,
-      "sha256": "7d18b2900bd6624fca057486567f952e94058e4796a04a7d49566f80ca65c02c",
+      "url": "https://github.com/tomaszstaniak/aros-capture/releases/download/v0.1.2-r2/AROSCapture-0.1.2-r2-aros-x86_64-abiv11-pc.zip",
+      "size": 726210,
+      "sha256": "ee82ec7dd729412d62b63128cbfc7bd9a1b5c153c13670a609e8defa834ba946",
       "depends": [],
       "recommends": [
         {
@@ -1625,7 +1609,7 @@
       "subdir": "AROSCapture",
       "icon": "AROSCapture.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-capture",
       "license": "MIT; bundled parts keep their own licences, see NOTICES",
       "post_install_notes": [
@@ -1640,7 +1624,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-23",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -1657,19 +1641,19 @@
       "runtime_tests": [],
       "first_added": "2026-11-06",
       "app_first_added": "2026-11-06",
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "media": {
         "icon": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aroscapture/04d922dc-icon.png",
-          "sha256": "04d922dcbc2de300be0155d92a1deb49fbf8f60571c1f174d3444052d750d01b",
-          "size": 2295,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aroscapture/952c8076-icon.png",
+          "sha256": "952c8076a50f995fc1fe3af7c71ee2e47755363dd5c1ba336d74c29bdb480a28",
+          "size": 6390,
           "width": 64,
           "height": 64
         },
         "icon_small": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aroscapture/cbbc2f1f-icon-small.png",
-          "sha256": "cbbc2f1f2e87f7e8e29366cf0e6eb79bc7bb95a1bc4963a2cc36ca872f2459ab",
-          "size": 936,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aroscapture/1488d1a0-icon-small.png",
+          "sha256": "1488d1a01b6d948c5beeae25c475fe3f551869141fdac240c13bb05fd3b06b8b",
+          "size": 1824,
           "width": 24,
           "height": 24
         }
@@ -5725,9 +5709,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "utility/workbench",
-      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r1/Dockbar-0.7.2-r1-aros-aarch64-abiv1-raspi.zip",
-      "size": 13697477,
-      "sha256": "f15ede5c5c0551095b0b7c2cf78b068060e1a1b9df9224c550dea80bfc9fe06c",
+      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r2/Dockbar-0.7.2-r2-aros-aarch64-abiv1-raspi.zip",
+      "size": 13686727,
+      "sha256": "dd399d4ad5df71690f56323db3ff4a30a80c8c32613d7cc75896a7f02f99c507",
       "depends": [],
       "replaces": [
         "dockbar-info-only"
@@ -5768,7 +5752,7 @@
       "subdir": "Dockbar",
       "icon": "Dockbar.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-dockbar",
       "license": "MIT; bundled parts keep their own licences, see NOTICES",
       "post_install_notes": [
@@ -5788,7 +5772,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-19",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -5805,19 +5789,19 @@
       "runtime_tests": [],
       "first_added": "2026-11-05",
       "app_first_added": "2026-11-05",
-      "updated": "2026-12-19",
+      "updated": "2026-12-22",
       "media": {
         "icon": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a7836a41-icon.png",
-          "sha256": "a7836a41dd102cef7ea47cf22d6574ff6b72007263ff7f8eacbdd0eab911bcbd",
-          "size": 726,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/3985dfd2-icon.png",
+          "sha256": "3985dfd27778754f32ce5d806d85d0d78059b40db48a810267f4c17ddfe90d3b",
+          "size": 4419,
           "width": 64,
           "height": 64
         },
         "icon_small": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a957a527-icon-small.png",
-          "sha256": "a957a527dcd94855381dea46cad0fa5532390e0bf3291a9d954a52e49ceb58db",
-          "size": 736,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/1be703c5-icon-small.png",
+          "sha256": "1be703c58950a27e3678d0f19fd06d301f1e3e70b460c2e485ee9d5e6d08cba9",
+          "size": 1345,
           "width": 24,
           "height": 24
         }
@@ -5830,9 +5814,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "utility/workbench",
-      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r1/Dockbar-0.7.2-r1-aros-x86_64-abiv1-pc.zip",
-      "size": 13399454,
-      "sha256": "c6be85259f4cc7dbf682e34741863982aa0a5d2ec5a91b7e1962014a1c6a6971",
+      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r2/Dockbar-0.7.2-r2-aros-x86_64-abiv1-pc.zip",
+      "size": 13368370,
+      "sha256": "32d8366b60f816d692b7b2cbd5e209dff2fff3f259d0a4835df9eddab3e21463",
       "depends": [],
       "replaces": [
         "dockbar-info-only"
@@ -5873,7 +5857,7 @@
       "subdir": "Dockbar",
       "icon": "Dockbar.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-dockbar",
       "license": "MIT; bundled parts keep their own licences, see NOTICES",
       "post_install_notes": [
@@ -5893,7 +5877,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-19",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -5910,19 +5894,19 @@
       "runtime_tests": [],
       "first_added": "2026-11-05",
       "app_first_added": "2026-11-05",
-      "updated": "2026-12-19",
+      "updated": "2026-12-22",
       "media": {
         "icon": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a7836a41-icon.png",
-          "sha256": "a7836a41dd102cef7ea47cf22d6574ff6b72007263ff7f8eacbdd0eab911bcbd",
-          "size": 726,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/3985dfd2-icon.png",
+          "sha256": "3985dfd27778754f32ce5d806d85d0d78059b40db48a810267f4c17ddfe90d3b",
+          "size": 4419,
           "width": 64,
           "height": 64
         },
         "icon_small": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a957a527-icon-small.png",
-          "sha256": "a957a527dcd94855381dea46cad0fa5532390e0bf3291a9d954a52e49ceb58db",
-          "size": 736,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/1be703c5-icon-small.png",
+          "sha256": "1be703c58950a27e3678d0f19fd06d301f1e3e70b460c2e485ee9d5e6d08cba9",
+          "size": 1345,
           "width": 24,
           "height": 24
         }
@@ -5935,9 +5919,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "utility/workbench",
-      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r1/Dockbar-0.7.2-r1-aros-x86_64-abiv11-pc.zip",
-      "size": 10345937,
-      "sha256": "15a8ba8ca8d3f538946760abd00649dad37e06a22c02220da8f804c73a4894f7",
+      "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r2/Dockbar-0.7.2-r2-aros-x86_64-abiv11-pc.zip",
+      "size": 10337030,
+      "sha256": "0e036c1306ecffc9e31b3db70b51be634e65078f4236c1f0db1000d58a7ad7f4",
       "depends": [],
       "replaces": [
         "dockbar-info-only"
@@ -5978,7 +5962,7 @@
       "subdir": "Dockbar",
       "icon": "Dockbar.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-dockbar",
       "license": "MIT; bundled parts keep their own licences, see NOTICES",
       "post_install_notes": [
@@ -5997,7 +5981,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-19",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -6014,19 +5998,19 @@
       "runtime_tests": [],
       "first_added": "2026-11-05",
       "app_first_added": "2026-11-05",
-      "updated": "2026-12-19",
+      "updated": "2026-12-22",
       "media": {
         "icon": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a7836a41-icon.png",
-          "sha256": "a7836a41dd102cef7ea47cf22d6574ff6b72007263ff7f8eacbdd0eab911bcbd",
-          "size": 726,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/3985dfd2-icon.png",
+          "sha256": "3985dfd27778754f32ce5d806d85d0d78059b40db48a810267f4c17ddfe90d3b",
+          "size": 4419,
           "width": 64,
           "height": 64
         },
         "icon_small": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a957a527-icon-small.png",
-          "sha256": "a957a527dcd94855381dea46cad0fa5532390e0bf3291a9d954a52e49ceb58db",
-          "size": 736,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/1be703c5-icon-small.png",
+          "sha256": "1be703c58950a27e3678d0f19fd06d301f1e3e70b460c2e485ee9d5e6d08cba9",
+          "size": 1345,
           "width": 24,
           "height": 24
         }

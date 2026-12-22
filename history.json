@@ -109,16 +109,16 @@
   "aroscapture/aarch64/v1": {
    "first_added": "2026-11-06",
    "commit": "47cabbf92322",
-   "archive": "317838b62d189b9016144ed0a42d495b550ec9fdcd34ba7532bf7cc2705563d8",
-   "updated": "2026-11-25",
-   "updated_commit": "409d2aafce16"
+   "archive": "e10b8684d04f4f607c2a778542941d41ea393b6bb72ca1a1e9804712b80af377",
+   "updated": "2026-12-22",
+   "updated_commit": "003ff0114382"
   },
   "aroscapture/x86_64/v11": {
    "first_added": "2026-11-06",
    "commit": "47cabbf92322",
-   "archive": "7d18b2900bd6624fca057486567f952e94058e4796a04a7d49566f80ca65c02c",
-   "updated": "2026-11-06",
-   "updated_commit": "09d86419ec66"
+   "archive": "ee82ec7dd729412d62b63128cbfc7bd9a1b5c153c13670a609e8defa834ba946",
+   "updated": "2026-12-22",
+   "updated_commit": "003ff0114382"
   },
   "arospkg/aarch64/v1": {
    "first_added": "2026-10-04",
@@ -417,23 +417,23 @@
   "dockbar/aarch64/v1": {
    "first_added": "2026-11-05",
    "commit": "4eb69841dd88",
-   "archive": "f15ede5c5c0551095b0b7c2cf78b068060e1a1b9df9224c550dea80bfc9fe06c",
-   "updated": "2026-12-19",
-   "updated_commit": "dbd08f21050b"
+   "archive": "dd399d4ad5df71690f56323db3ff4a30a80c8c32613d7cc75896a7f02f99c507",
+   "updated": "2026-12-22",
+   "updated_commit": "003ff0114382"
   },
   "dockbar/x86_64/v1": {
    "first_added": "2026-11-05",
    "commit": "4eb69841dd88",
-   "archive": "c6be85259f4cc7dbf682e34741863982aa0a5d2ec5a91b7e1962014a1c6a6971",
-   "updated": "2026-12-19",
-   "updated_commit": "dbd08f21050b"
+   "archive": "32d8366b60f816d692b7b2cbd5e209dff2fff3f259d0a4835df9eddab3e21463",
+   "updated": "2026-12-22",
+   "updated_commit": "003ff0114382"
   },
   "dockbar/x86_64/v11": {
    "first_added": "2026-11-05",
    "commit": "4eb69841dd88",
-   "archive": "15a8ba8ca8d3f538946760abd00649dad37e06a22c02220da8f804c73a4894f7",
-   "updated": "2026-12-19",
-   "updated_commit": "dbd08f21050b"
+   "archive": "0e036c1306ecffc9e31b3db70b51be634e65078f4236c1f0db1000d58a7ad7f4",
+   "updated": "2026-12-22",
+   "updated_commit": "003ff0114382"
   },
   "dosbox/i386/v0": {
    "first_added": "2026-10-03",
