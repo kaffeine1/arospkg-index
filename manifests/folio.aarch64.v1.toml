@@ -4,7 +4,7 @@
 
 id              = "folio"
 version         = "0.7"
-revision        = 2
+revision        = 3
 summary         = "PDF reader with two-page spreads, search and highlighting"
 category        = "office/misc"
 license         = "AGPL-3.0-or-later"
@@ -21,10 +21,10 @@ post_install_notes = [
   "Launch from the Folio icon, which sets an 8 MiB stack. Shell: Stack 8388608.",
   "Opening external web links requires openurl.library.",
 ]
-sha256          = "927a2b535aba94d5af63a0f6120d96ba5fc9ed41c00e42ee31e5ce20a30f1ab8"
-size            = 28885862
+sha256          = "ad83611039b52b7c465cdd2a0bc2baf961362661285b41c51ffea1731f56f564"
+size            = 28912568
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7-r2/Folio-0.7.aarch64-aros-raspi.zip"
+url             = "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7-r3/Folio-0.7-r3-aros-aarch64-abiv1-raspi.zip"
 
 [[requires_system]]
 type = "library"
@@ -56,8 +56,8 @@ id = "cybergraphics.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-foliopdf"
-revision = "v0.7-r2"
-archive = "Folio-0.7-source.zip"
+revision = "v0.7-r3"
+archive = "Folio-0.7-r3-source.zip"
 built_with = "aarch64 Raspberry Pi ABIv1 (nightly 2026-11-24 SDK), Clang 20.1.0"
 
 [launch]

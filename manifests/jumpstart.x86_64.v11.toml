@@ -1,6 +1,6 @@
 # Jumpstart 0.10.0 for x86_64 AROS ABIv11 (ABIv11 distributions), PC.
 # Our own program, published by its author as an asset of the GitHub release
-# v0.10.0. The mainline x86_64 and Raspberry Pi entries stay at 0.9.0 for now.
+# v0.10.0-r2.
 # 0.10.0 keeps pictures (IFF ILBM) in the clipboard history and shows how long
 # the last index refresh took.
 # 0.9.0 fixes the ARexx port left behind on exit, file rows that opened another
@@ -22,13 +22,13 @@
 status          = "approved"
 id              = "jumpstart"
 version         = "0.10.0"
-revision        = 1
+revision        = 2
 summary         = "Keyboard launcher: programs, files, windows, calculator, currencies, packages, clipboard history"
 category        = "utility/workbench"
 license         = "MIT; bundled parts keep their own licences, see ReadMe"
-url             = "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0/Jumpstart-0.10.0-aros-x86_64-abiv11-pc.zip"
-size            = 2926958
-sha256          = "c3d42ddf6cb6f8306512a4bdac40b6960b4d1563c682169bb45fdd15df26b04f"
+url             = "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0-r2/Jumpstart-0.10.0-r2-aros-x86_64-abiv11-pc.zip"
+size            = 2933892
+sha256          = "986a57c26800199e01f28fd2aad90f53a2b3611ad652ab89e9f85b5b13b074a4"
 kind            = "app"
 arch            = "x86_64"
 abi             = "v11"
@@ -74,7 +74,7 @@ id   = "freetype2.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-launcher"
-revision   = "v0.10.0"
+revision   = "v0.10.0-r2"
 built_with = "AROS ABIv11 2026.09 SDK, GCC 10.5.0"
 
 [launch]
