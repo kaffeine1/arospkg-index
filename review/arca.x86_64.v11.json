@@ -4,14 +4,15 @@
  "id": "arca",
  "arch": "x86_64",
  "abi": "v11",
- "date": "2026-11-23",
- "sha256": "4e6c26675694235063d0fdc327b3b9b3700d021b5a0829b88347f25e3dc74fa0",
- "size": 3626626,
- "manifest_digest": "e4ad8ed2f7fcf27a37332e4dad3903f063e941d110a6e8b83db6e79ed380eece",
+ "date": "2026-12-22",
+ "sha256": "555e6d06da00c403010861a163163a6eb215005c04283d083c0f5f6b6962caa0",
+ "size": 3648047,
+ "manifest_digest": "7dae8cf5c68cb8c4e202898273b1430140ff400332624afd01cfd75ab11305b3",
  "result": "passed",
  "sizes": {
   "largest_member": 2867800,
-  "unpacked": 8104229
+  "unpacked": 8136805,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 2867800 bytes (Arca/Arca), 8104229 bytes unpacked"
+   "detail": "largest member 2867800 bytes (Arca/Arca), 8136805 bytes unpacked"
   },
   {
    "name": "paths",

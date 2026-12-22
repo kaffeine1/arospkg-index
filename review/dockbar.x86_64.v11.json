@@ -5,13 +5,13 @@
  "arch": "x86_64",
  "abi": "v11",
  "date": "2026-12-22",
- "sha256": "0e036c1306ecffc9e31b3db70b51be634e65078f4236c1f0db1000d58a7ad7f4",
- "size": 10337030,
- "manifest_digest": "1f4c85571fec5b46f3377ea705f956bce6f4a9f7aeb0cbbb3f0a61f56f19873a",
+ "sha256": "4eea485658335a38941990749848662d30eec462fcfbaa7fdccdc22d4a8c4968",
+ "size": 10383586,
+ "manifest_digest": "639291deef0952487d715dec96682e601da558db7e4e0a5edf03acfe6226e8c5",
  "result": "passed",
  "sizes": {
   "largest_member": 5925740,
-  "unpacked": 20023235,
+  "unpacked": 20081544,
   "kind": "zip"
  },
  "checks": [
@@ -28,12 +28,12 @@
   {
    "name": "archive",
    "result": "passed",
-   "detail": "99 members"
+   "detail": "100 members"
   },
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 5925740 bytes (Dockbar/Widgets/org.aros.weather/assets/sprites.pak), 20023235 bytes unpacked"
+   "detail": "largest member 5925740 bytes (Dockbar/Widgets/org.aros.weather/assets/sprites.pak), 20081544 bytes unpacked"
   },
   {
    "name": "paths",

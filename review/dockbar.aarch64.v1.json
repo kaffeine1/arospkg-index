@@ -5,13 +5,13 @@
  "arch": "aarch64",
  "abi": "v1",
  "date": "2026-12-22",
- "sha256": "dd399d4ad5df71690f56323db3ff4a30a80c8c32613d7cc75896a7f02f99c507",
- "size": 13686727,
- "manifest_digest": "2a34120f89a7dfa08ba422d55b58642cb288b9634ef190bf64b5bb922abf0212",
+ "sha256": "5b0abf6ef1d65c3bae8acf9b4321d39166da971067208f82d64f0857be06c5ea",
+ "size": 13733282,
+ "manifest_digest": "255e28bd68ee81679061c292905b1aa83de17d4fd0c6300ac91b302eaedadddd",
  "result": "passed",
  "sizes": {
   "largest_member": 10992824,
-  "unpacked": 33667251,
+  "unpacked": 33725560,
   "kind": "zip"
  },
  "checks": [
@@ -28,12 +28,12 @@
   {
    "name": "archive",
    "result": "passed",
-   "detail": "98 members"
+   "detail": "99 members"
   },
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 10992824 bytes (Dockbar/Widgets/org.aros.weather/bin/aarch64-raspi-v1/WeatherProvider), 33667251 bytes unpacked"
+   "detail": "largest member 10992824 bytes (Dockbar/Widgets/org.aros.weather/bin/aarch64-raspi-v1/WeatherProvider), 33725560 bytes unpacked"
   },
   {
    "name": "paths",
