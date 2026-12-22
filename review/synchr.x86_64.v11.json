@@ -4,14 +4,14 @@
  "id": "synchr",
  "arch": "x86_64",
  "abi": "v11",
- "date": "2026-12-07",
- "sha256": "5e8f8d4fb0ef41a090606c4e8bfe414cbe143deecbfa50b524ddd0da2b693c0b",
- "size": 2451983,
- "manifest_digest": "610586154db9030cbeea4f7fb332d8b70f4f3a68183f21e132344b84babed489",
+ "date": "2026-12-22",
+ "sha256": "d71bac07bc390a7b3ae3f9588d6dae992ddf796dfb79f4497c91f9f0bc175ba9",
+ "size": 2447033,
+ "manifest_digest": "1dc371a7c38d01dc4f98380a5eda251953441154e857e4fdae8d8e7d8ecc529f",
  "result": "passed",
  "sizes": {
   "largest_member": 8846728,
-  "unpacked": 8993185,
+  "unpacked": 9039159,
   "kind": "zip"
  },
  "checks": [
@@ -28,12 +28,12 @@
   {
    "name": "archive",
    "result": "passed",
-   "detail": "9 members"
+   "detail": "10 members"
   },
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 8846728 bytes (Synchr/SynchrEngine), 8993185 bytes unpacked"
+   "detail": "largest member 8846728 bytes (Synchr/SynchrEngine), 9039159 bytes unpacked"
   },
   {
    "name": "paths",

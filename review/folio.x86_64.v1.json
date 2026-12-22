@@ -4,14 +4,15 @@
  "id": "folio",
  "arch": "x86_64",
  "abi": "v1",
- "date": "2026-11-25",
- "sha256": "8631f02345f4714c766fb80528d2da5ce0893c8bb20f333e098828a51feb7f4d",
- "size": 28566592,
- "manifest_digest": "5eea2797f6343e885f4d6e270ee9f3e935a6eaeb063507146e721ba42362f909",
+ "date": "2026-12-22",
+ "sha256": "89fe136abb142af447238e6b59c7f055d6cbabe871d680d60f546c606e35001f",
+ "size": 28593308,
+ "manifest_digest": "7d333145d8904e4d272949adb81f69be0364a1d6786e834050dae496d183f5e8",
  "result": "passed",
  "sizes": {
   "largest_member": 40639896,
-  "unpacked": 40795756
+  "unpacked": 40833839,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -27,12 +28,12 @@
   {
    "name": "archive",
    "result": "passed",
-   "detail": "22 members"
+   "detail": "23 members"
   },
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 40639896 bytes (Folio/Folio), 40795756 bytes unpacked"
+   "detail": "largest member 40639896 bytes (Folio/Folio), 40833839 bytes unpacked"
   },
   {
    "name": "paths",

@@ -4,14 +4,15 @@
  "id": "jumpstart",
  "arch": "aarch64",
  "abi": "v1",
- "date": "2026-11-25",
- "sha256": "6bd127e6a2c460b2f7cef1a3bc2735b9b7f568e7931e8d6bb64de64c130cc564",
- "size": 4555917,
- "manifest_digest": "af9433c5ada279b4ff742f5bbd78fafaa6629d4c18698c8403e1b2d535a45812",
+ "date": "2026-12-22",
+ "sha256": "52784394b8b880661023f9bf6f7caaa895d6cf2c515263cad7cfd61035c439b2",
+ "size": 4564853,
+ "manifest_digest": "17d6af205cf14c4c8fd5e2be027489c0fdd7655a27576153ed9006a9cd47e296",
  "result": "passed",
  "sizes": {
   "largest_member": 10968360,
-  "unpacked": 15565342
+  "unpacked": 15614650,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -27,12 +28,12 @@
   {
    "name": "archive",
    "result": "passed",
-   "detail": "43 members"
+   "detail": "44 members"
   },
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 10968360 bytes (Jumpstart/Widgets/org.aros.currency/bin/aarch64-raspi-v1/CurrencyProvider), 15565342 bytes unpacked"
+   "detail": "largest member 10968360 bytes (Jumpstart/Widgets/org.aros.currency/bin/aarch64-raspi-v1/CurrencyProvider), 15614650 bytes unpacked"
   },
   {
    "name": "paths",

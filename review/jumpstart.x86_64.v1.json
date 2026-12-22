@@ -4,14 +4,15 @@
  "id": "jumpstart",
  "arch": "x86_64",
  "abi": "v1",
- "date": "2026-11-25",
- "sha256": "3426d042a6292e9e01517e27da586a0f20cdf5ba16600d7c303300934fcc8f1e",
- "size": 4362867,
- "manifest_digest": "6150179bc67ae0d8c33fc4495a7352cf9c029a9f76622a98659539131bca281e",
+ "date": "2026-12-22",
+ "sha256": "3004cbb595d291b32b7d107e1e786f475dcd4c547f59ab9710c7e958a7c04089",
+ "size": 4350203,
+ "manifest_digest": "71bc99d5611b747664d411c5dfd7e0b12ded33c97dad2e29f41cbc55127b1f7a",
  "result": "passed",
  "sizes": {
   "largest_member": 9609240,
-  "unpacked": 13955436
+  "unpacked": 14004744,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -27,12 +28,12 @@
   {
    "name": "archive",
    "result": "passed",
-   "detail": "43 members"
+   "detail": "44 members"
   },
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 9609240 bytes (Jumpstart/Widgets/org.aros.currency/bin/x86_64-v1/CurrencyProvider), 13955436 bytes unpacked"
+   "detail": "largest member 9609240 bytes (Jumpstart/Widgets/org.aros.currency/bin/x86_64-v1/CurrencyProvider), 14004744 bytes unpacked"
   },
   {
    "name": "paths",

@@ -5747,9 +5747,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "office/misc",
-      "url": "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7-r2/Folio-0.7.aarch64-aros-raspi.zip",
-      "size": 28885862,
-      "sha256": "927a2b535aba94d5af63a0f6120d96ba5fc9ed41c00e42ee31e5ce20a30f1ab8",
+      "url": "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7-r3/Folio-0.7-r3-aros-aarch64-abiv1-raspi.zip",
+      "size": 28912568,
+      "sha256": "ad83611039b52b7c465cdd2a0bc2baf961362661285b41c51ffea1731f56f564",
       "depends": [],
       "requires_system": [
         {
@@ -5788,7 +5788,7 @@
       "subdir": "Folio",
       "icon": "Folio.info",
       "install": {},
-      "revision": 2,
+      "revision": 3,
       "source": "https://github.com/tomaszstaniak/aros-foliopdf",
       "license": "AGPL-3.0-or-later",
       "post_install_notes": [
@@ -5805,7 +5805,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -5819,25 +5819,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi AArch64 nightly 2026-11-24",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start"
-          ],
-          "note": "0.7 revision 2: installed from a local index by apkg 0.8.4; verify ok; window opened from Workbench; no document opened"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-10-04",
       "app_first_added": "2026-09-26",
-      "updated": "2026-11-25"
+      "updated": "2026-12-22"
     },
     {
       "id": "folio",
@@ -5929,9 +5914,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "office/misc",
-      "url": "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7-r2/Folio-0.7.x86_64-aros-v1.zip",
-      "size": 28566592,
-      "sha256": "8631f02345f4714c766fb80528d2da5ce0893c8bb20f333e098828a51feb7f4d",
+      "url": "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7-r3/Folio-0.7-r3-aros-x86_64-abiv1-pc.zip",
+      "size": 28593308,
+      "sha256": "89fe136abb142af447238e6b59c7f055d6cbabe871d680d60f546c606e35001f",
       "depends": [],
       "requires_system": [
         {
@@ -5970,7 +5955,7 @@
       "subdir": "Folio",
       "icon": "Folio.info",
       "install": {},
-      "revision": 2,
+      "revision": 3,
       "source": "https://github.com/tomaszstaniak/aros-foliopdf",
       "license": "AGPL-3.0-or-later",
       "post_install_notes": [
@@ -5986,7 +5971,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -6000,25 +5985,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 2026-11-24",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start"
-          ],
-          "note": "0.7 revision 2: installed from a local index by apkg 0.8.3 rebuilt for this nightly; verify ok; window opened from Workbench; no document opened"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-08",
       "app_first_added": "2026-09-26",
-      "updated": "2026-11-25"
+      "updated": "2026-12-22"
     },
     {
       "id": "folio",
@@ -6027,9 +5997,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "office/misc",
-      "url": "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7/Folio-0.7.x86_64-aros-v11.zip",
-      "size": 28570985,
-      "sha256": "0f6ebcd01a367f63691f888c2c539a1da1e6140f9f672f9b63056aa9990cfaf9",
+      "url": "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7-r3/Folio-0.7-r3-aros-x86_64-abiv11-pc.zip",
+      "size": 28597700,
+      "sha256": "cf11debb2fe3e426d63a4b3aa6cf89e9ff46bcb1c75751b67539c5190785f032",
       "depends": [],
       "requires_system": [
         {
@@ -6074,7 +6044,7 @@
       "subdir": "Folio",
       "icon": "Folio.info",
       "install": {},
-      "revision": 1,
+      "revision": 3,
       "source": "https://github.com/tomaszstaniak/aros-foliopdf",
       "license": "AGPL-3.0-or-later",
       "post_install_notes": [
@@ -6089,7 +6059,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-23",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -6103,28 +6073,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3, pool baseline v11-20260923",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-17",
-          "result": "passed",
-          "checked": [
-            "install",
-            "upgrade",
-            "verify",
-            "start",
-            "run",
-            "remove"
-          ],
-          "note": "QEMU: 0.6 upgrade, verify, user file kept, Shell/Workbench, highlight/save/reopen, remove. Repacked archive has byte-identical tested members. No hardware GPU."
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-09-26",
       "app_first_added": "2026-09-26",
-      "updated": "2026-11-17"
+      "updated": "2026-12-22"
     },
     {
       "id": "ft2clone",
@@ -9083,9 +9035,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "utility/workbench",
-      "url": "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0/Jumpstart-0.10.0-aros-aarch64-abiv1-raspi.zip",
-      "size": 4555917,
-      "sha256": "6bd127e6a2c460b2f7cef1a3bc2735b9b7f568e7931e8d6bb64de64c130cc564",
+      "url": "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0-r2/Jumpstart-0.10.0-r2-aros-aarch64-abiv1-raspi.zip",
+      "size": 4564853,
+      "sha256": "52784394b8b880661023f9bf6f7caaa895d6cf2c515263cad7cfd61035c439b2",
       "depends": [],
       "requires_system": [
         {
@@ -9124,7 +9076,7 @@
       "subdir": "Jumpstart",
       "icon": "Jumpstart.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-launcher",
       "license": "MIT; bundled parts keep their own licences, see ReadMe",
       "post_install_notes": [
@@ -9143,7 +9095,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -9157,25 +9109,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi AArch64 nightly 2026-11-24",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "start",
-            "run"
-          ],
-          "note": "0.10.0: apkg 0.8.4 installed it from a local index; panel on the hotkey; a currency query answered with the rates of the day over HTTPS"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-18",
       "app_first_added": "2026-11-18",
-      "updated": "2026-11-25"
+      "updated": "2026-12-22"
     },
     {
       "id": "jumpstart",
@@ -9184,9 +9121,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "utility/workbench",
-      "url": "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0/Jumpstart-0.10.0-aros-x86_64-abiv1-pc.zip",
-      "size": 4362867,
-      "sha256": "3426d042a6292e9e01517e27da586a0f20cdf5ba16600d7c303300934fcc8f1e",
+      "url": "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0-r2/Jumpstart-0.10.0-r2-aros-x86_64-abiv1-pc.zip",
+      "size": 4350203,
+      "sha256": "3004cbb595d291b32b7d107e1e786f475dcd4c547f59ab9710c7e958a7c04089",
       "depends": [],
       "requires_system": [
         {
@@ -9225,7 +9162,7 @@
       "subdir": "Jumpstart",
       "icon": "Jumpstart.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-launcher",
       "license": "MIT; bundled parts keep their own licences, see ReadMe",
       "post_install_notes": [
@@ -9244,7 +9181,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -9258,25 +9195,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 2026-11-24",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start"
-          ],
-          "note": "0.10.0: apkg 0.8.4 installed it from a local index; verify ok; panel on the hotkey, typing; widgets and clipboard pictures not run"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-18",
       "app_first_added": "2026-11-18",
-      "updated": "2026-11-25"
+      "updated": "2026-12-22"
     },
     {
       "id": "jumpstart",
@@ -9285,9 +9207,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "utility/workbench",
-      "url": "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0/Jumpstart-0.10.0-aros-x86_64-abiv11-pc.zip",
-      "size": 2926958,
-      "sha256": "c3d42ddf6cb6f8306512a4bdac40b6960b4d1563c682169bb45fdd15df26b04f",
+      "url": "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0-r2/Jumpstart-0.10.0-r2-aros-x86_64-abiv11-pc.zip",
+      "size": 2933892,
+      "sha256": "986a57c26800199e01f28fd2aad90f53a2b3611ad652ab89e9f85b5b13b074a4",
       "depends": [],
       "requires_system": [
         {
@@ -9326,7 +9248,7 @@
       "subdir": "Jumpstart",
       "icon": "Jumpstart.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-launcher",
       "license": "MIT; bundled parts keep their own licences, see ReadMe",
       "post_install_notes": [
@@ -9343,7 +9265,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -9357,27 +9279,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "upgrade",
-            "start",
-            "remove",
-            "verify"
-          ],
-          "note": "apkg 0.8.3, local index: 0.9.0 upgraded to these bytes, 35 files verified; started; an earlier clipboard picture restored and read back equal; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-18",
       "app_first_added": "2026-11-18",
-      "updated": "2026-11-25"
+      "updated": "2026-12-22"
     },
     {
       "id": "keen4",
@@ -15401,9 +15306,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "network/misc",
-      "url": "https://github.com/tomaszstaniak/aros-synchr/releases/download/v0.4-r1/Synchr-0.4-r1-aros-aarch64-abiv1-raspi.zip",
-      "size": 2712644,
-      "sha256": "a0b15b641caece73e8de235e21ef5d9a2716e9243acf6f375bb269163727faa4",
+      "url": "https://github.com/tomaszstaniak/aros-synchr/releases/download/v0.4-r2/Synchr-0.4-r2-aros-aarch64-abiv1-raspi.zip",
+      "size": 2721679,
+      "sha256": "176419bc70d7bbe70fadc1b93017dfe14bd62ff4ad3901546ad2f7959ae63662",
       "depends": [],
       "requires_system": [
         {
@@ -15438,7 +15343,7 @@
       "subdir": "Synchr",
       "icon": "Synchr.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-synchr",
       "license": "MIT; bundled parts keep their own licences, see NOTICE.txt",
       "post_install_notes": [
@@ -15456,7 +15361,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-07",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -15470,26 +15375,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi AArch64 nightly 2026-11-24",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b",
-          "date": "2026-12-07",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start",
-            "run"
-          ],
-          "note": "0.4 r1: installed by apkg 0.8.7; verify ok; window connected to Syncthing 2.1.7, Polish file names both ways, .stignore"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-22",
       "app_first_added": "2026-11-22",
-      "updated": "2026-12-07"
+      "updated": "2026-12-22"
     },
     {
       "id": "synchr",
@@ -15498,9 +15387,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "network/misc",
-      "url": "https://github.com/tomaszstaniak/aros-synchr/releases/download/v0.4-r1/Synchr-0.4-r1-aros-x86_64-abiv1-pc.zip",
-      "size": 2439702,
-      "sha256": "02510d82d79cc21593ef94ceb2c37f55b5da9564adc64720ee07c08a94ccb8e3",
+      "url": "https://github.com/tomaszstaniak/aros-synchr/releases/download/v0.4-r2/Synchr-0.4-r2-aros-x86_64-abiv1-pc.zip",
+      "size": 2434550,
+      "sha256": "bdec392b9c9e048904548b692c18564a406234e4c68ee4d0a6e18872d218d058",
       "depends": [],
       "requires_system": [
         {
@@ -15535,7 +15424,7 @@
       "subdir": "Synchr",
       "icon": "Synchr.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-synchr",
       "license": "MIT; bundled parts keep their own licences, see NOTICE.txt",
       "post_install_notes": [
@@ -15554,7 +15443,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-07",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -15568,27 +15457,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 2026-12-01",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-12-07",
-          "result": "passed",
-          "checked": [
-            "install",
-            "upgrade",
-            "verify",
-            "start",
-            "run"
-          ],
-          "note": "0.4 r1: apkg 0.8.7 upgraded 0.3-aros1 to 0.4-aros1, Data kept; verify ok; sync with Syncthing 2.1.7: Polish names, .stignore, .stversions"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-22",
       "app_first_added": "2026-11-22",
-      "updated": "2026-12-07"
+      "updated": "2026-12-22"
     },
     {
       "id": "synchr",
@@ -15597,9 +15469,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "network/misc",
-      "url": "https://github.com/tomaszstaniak/aros-synchr/releases/download/v0.4-r1/Synchr-0.4-r1-aros-x86_64-abiv11-pc.zip",
-      "size": 2451983,
-      "sha256": "5e8f8d4fb0ef41a090606c4e8bfe414cbe143deecbfa50b524ddd0da2b693c0b",
+      "url": "https://github.com/tomaszstaniak/aros-synchr/releases/download/v0.4-r2/Synchr-0.4-r2-aros-x86_64-abiv11-pc.zip",
+      "size": 2447033,
+      "sha256": "d71bac07bc390a7b3ae3f9588d6dae992ddf796dfb79f4497c91f9f0bc175ba9",
       "depends": [],
       "requires_system": [
         {
@@ -15630,7 +15502,7 @@
       "subdir": "Synchr",
       "icon": "Synchr.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-synchr",
       "license": "MIT; bundled parts keep their own licences, see NOTICE.txt",
       "post_install_notes": [
@@ -15648,7 +15520,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-07",
+        "date": "2026-12-22",
         "checked": [
           "metadata",
           "download",
@@ -15662,26 +15534,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3 (ABIv11)",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-12-07",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start",
-            "run"
-          ],
-          "note": "0.4 r1: installed by apkg 0.8.7; verify ok; window connected to Syncthing 2.1.7, Polish file names both ways, .stignore"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-22",
       "app_first_added": "2026-11-22",
-      "updated": "2026-12-07"
+      "updated": "2026-12-22"
     },
     {
       "id": "tbftss",

@@ -592,9 +592,9 @@
   "folio/aarch64/v1": {
    "first_added": "2026-10-04",
    "commit": "005b792d561b",
-   "archive": "927a2b535aba94d5af63a0f6120d96ba5fc9ed41c00e42ee31e5ce20a30f1ab8",
-   "updated": "2026-11-25",
-   "updated_commit": "1b5472775345"
+   "archive": "ad83611039b52b7c465cdd2a0bc2baf961362661285b41c51ffea1731f56f564",
+   "updated": "2026-12-22",
+   "updated_commit": "efc880db2453"
   },
   "folio/i386/v0": {
    "first_added": "2026-10-04",
@@ -606,16 +606,16 @@
   "folio/x86_64/v1": {
    "first_added": "2026-11-08",
    "commit": "a58a14ffafb6",
-   "archive": "8631f02345f4714c766fb80528d2da5ce0893c8bb20f333e098828a51feb7f4d",
-   "updated": "2026-11-25",
-   "updated_commit": "adb846f02d7c"
+   "archive": "89fe136abb142af447238e6b59c7f055d6cbabe871d680d60f546c606e35001f",
+   "updated": "2026-12-22",
+   "updated_commit": "efc880db2453"
   },
   "folio/x86_64/v11": {
    "first_added": "2026-09-26",
    "commit": "be18c1cd518e",
-   "archive": "0f6ebcd01a367f63691f888c2c539a1da1e6140f9f672f9b63056aa9990cfaf9",
-   "updated": "2026-11-17",
-   "updated_commit": "9fae455cc781"
+   "archive": "cf11debb2fe3e426d63a4b3aa6cf89e9ff46bcb1c75751b67539c5190785f032",
+   "updated": "2026-12-22",
+   "updated_commit": "efc880db2453"
   },
   "ft2clone/x86_64/v11": {
    "first_added": "2026-09-29",
@@ -865,23 +865,23 @@
   "jumpstart/aarch64/v1": {
    "first_added": "2026-11-18",
    "commit": "2479e70e1d70",
-   "archive": "6bd127e6a2c460b2f7cef1a3bc2735b9b7f568e7931e8d6bb64de64c130cc564",
-   "updated": "2026-11-25",
-   "updated_commit": "131e05716682"
+   "archive": "52784394b8b880661023f9bf6f7caaa895d6cf2c515263cad7cfd61035c439b2",
+   "updated": "2026-12-22",
+   "updated_commit": "efc880db2453"
   },
   "jumpstart/x86_64/v1": {
    "first_added": "2026-11-18",
    "commit": "2479e70e1d70",
-   "archive": "3426d042a6292e9e01517e27da586a0f20cdf5ba16600d7c303300934fcc8f1e",
-   "updated": "2026-11-25",
-   "updated_commit": "086c4aba105a"
+   "archive": "3004cbb595d291b32b7d107e1e786f475dcd4c547f59ab9710c7e958a7c04089",
+   "updated": "2026-12-22",
+   "updated_commit": "efc880db2453"
   },
   "jumpstart/x86_64/v11": {
    "first_added": "2026-11-18",
    "commit": "2479e70e1d70",
-   "archive": "c3d42ddf6cb6f8306512a4bdac40b6960b4d1563c682169bb45fdd15df26b04f",
-   "updated": "2026-11-25",
-   "updated_commit": "20ad59b871aa"
+   "archive": "986a57c26800199e01f28fd2aad90f53a2b3611ad652ab89e9f85b5b13b074a4",
+   "updated": "2026-12-22",
+   "updated_commit": "efc880db2453"
   },
   "keen4/x86_64/v11": {
    "first_added": "2026-09-29",
@@ -1446,23 +1446,23 @@
   "synchr/aarch64/v1": {
    "first_added": "2026-11-22",
    "commit": "f750ab420b44",
-   "archive": "a0b15b641caece73e8de235e21ef5d9a2716e9243acf6f375bb269163727faa4",
-   "updated": "2026-12-07",
-   "updated_commit": "f181940fcb33"
+   "archive": "176419bc70d7bbe70fadc1b93017dfe14bd62ff4ad3901546ad2f7959ae63662",
+   "updated": "2026-12-22",
+   "updated_commit": "efc880db2453"
   },
   "synchr/x86_64/v1": {
    "first_added": "2026-11-22",
    "commit": "f750ab420b44",
-   "archive": "02510d82d79cc21593ef94ceb2c37f55b5da9564adc64720ee07c08a94ccb8e3",
-   "updated": "2026-12-07",
-   "updated_commit": "f181940fcb33"
+   "archive": "bdec392b9c9e048904548b692c18564a406234e4c68ee4d0a6e18872d218d058",
+   "updated": "2026-12-22",
+   "updated_commit": "efc880db2453"
   },
   "synchr/x86_64/v11": {
    "first_added": "2026-11-22",
    "commit": "f750ab420b44",
-   "archive": "5e8f8d4fb0ef41a090606c4e8bfe414cbe143deecbfa50b524ddd0da2b693c0b",
-   "updated": "2026-12-07",
-   "updated_commit": "f181940fcb33"
+   "archive": "d71bac07bc390a7b3ae3f9588d6dae992ddf796dfb79f4497c91f9f0bc175ba9",
+   "updated": "2026-12-22",
+   "updated_commit": "efc880db2453"
   },
   "tbftss/x86_64/v11": {
    "first_added": "2026-09-29",
