@@ -1,13 +1,13 @@
 status          = "approved"
 id              = "aroscapture"
-version         = "0.1.1"
-revision        = 1
+version         = "0.1.2"
+revision        = 2
 summary         = "Screenshot tool: area capture, markup editor, PNG, clipboard, drag to drawers, Shell commands"
 category        = "graphics/edit"
 license         = "MIT; bundled parts keep their own licences, see NOTICES"
-url             = "https://github.com/tomaszstaniak/aros-capture/releases/download/v0.1.1/AROSCapture-0.1.1-aros-x86_64-abiv11-pc.zip"
-size            = 709071
-sha256          = "7d18b2900bd6624fca057486567f952e94058e4796a04a7d49566f80ca65c02c"
+url             = "https://github.com/tomaszstaniak/aros-capture/releases/download/v0.1.2-r2/AROSCapture-0.1.2-r2-aros-x86_64-abiv11-pc.zip"
+size            = 726210
+sha256          = "ee82ec7dd729412d62b63128cbfc7bd9a1b5c153c13670a609e8defa834ba946"
 kind            = "app"
 arch            = "x86_64"
 abi             = "v11"
@@ -60,7 +60,7 @@ id   = "iffparse.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-capture"
-revision   = "v0.1.1"
+revision   = "v0.1.2-r2"
 built_with = "AROS ABIv11 2026.09 SDK, GCC 10.5.0"
 
 [launch]
