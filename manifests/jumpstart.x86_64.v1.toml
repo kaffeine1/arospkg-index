@@ -23,13 +23,13 @@
 status          = "approved"
 id              = "jumpstart"
 version         = "0.10.0"
-revision        = 1
+revision        = 2
 summary         = "Keyboard launcher: programs, files, windows, calculator, currencies, packages, clipboard history"
 category        = "utility/workbench"
 license         = "MIT; bundled parts keep their own licences, see ReadMe"
-url             = "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0/Jumpstart-0.10.0-aros-x86_64-abiv1-pc.zip"
-size            = 4362867
-sha256          = "3426d042a6292e9e01517e27da586a0f20cdf5ba16600d7c303300934fcc8f1e"
+url             = "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0-r2/Jumpstart-0.10.0-r2-aros-x86_64-abiv1-pc.zip"
+size            = 4350203
+sha256          = "3004cbb595d291b32b7d107e1e786f475dcd4c547f59ab9710c7e958a7c04089"
 kind            = "app"
 arch            = "x86_64"
 abi             = "v1"
@@ -77,7 +77,7 @@ id   = "freetype2.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-launcher"
-revision   = "v0.10.0"
+revision   = "v0.10.0-r2"
 built_with = "official mainline AROS x86_64 SDK of 2026-11-10 (ABIv1), GCC 10.5.0"
 
 [launch]

@@ -22,13 +22,13 @@
 status          = "approved"
 id              = "jumpstart"
 version         = "0.10.0"
-revision        = 1
+revision        = 2
 summary         = "Keyboard launcher: programs, files, windows, calculator, currencies, packages, clipboard history"
 category        = "utility/workbench"
 license         = "MIT; bundled parts keep their own licences, see ReadMe"
-url             = "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0/Jumpstart-0.10.0-aros-aarch64-abiv1-raspi.zip"
-size            = 4555917
-sha256          = "6bd127e6a2c460b2f7cef1a3bc2735b9b7f568e7931e8d6bb64de64c130cc564"
+url             = "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0-r2/Jumpstart-0.10.0-r2-aros-aarch64-abiv1-raspi.zip"
+size            = 4564853
+sha256          = "52784394b8b880661023f9bf6f7caaa895d6cf2c515263cad7cfd61035c439b2"
 kind            = "app"
 arch            = "aarch64"
 abi             = "v1"
@@ -76,7 +76,7 @@ id   = "freetype2.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-launcher"
-revision   = "v0.10.0"
+revision   = "v0.10.0-r2"
 built_with = "AROS raspi-aarch64 SDK of 2026-11-10 (mainline ABIv1), Clang 20.1.0"
 
 [launch]

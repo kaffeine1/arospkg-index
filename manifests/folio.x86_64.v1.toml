@@ -4,7 +4,7 @@
 
 id              = "folio"
 version         = "0.7"
-revision        = 2
+revision        = 3
 summary         = "PDF reader with two-page spreads, search and highlighting"
 category        = "office/misc"
 license         = "AGPL-3.0-or-later"
@@ -20,10 +20,10 @@ post_install_notes = [
   "Launch from the Folio icon, which sets an 8 MiB stack. Shell: Stack 8388608.",
   "Opening external web links requires openurl.library.",
 ]
-sha256          = "8631f02345f4714c766fb80528d2da5ce0893c8bb20f333e098828a51feb7f4d"
-size            = 28566592
+sha256          = "89fe136abb142af447238e6b59c7f055d6cbabe871d680d60f546c606e35001f"
+size            = 28593308
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7-r2/Folio-0.7.x86_64-aros-v1.zip"
+url             = "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7-r3/Folio-0.7-r3-aros-x86_64-abiv1-pc.zip"
 
 [[requires_system]]
 type = "library"
@@ -55,8 +55,8 @@ id = "cybergraphics.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-foliopdf"
-revision = "v0.7-r2"
-archive = "Folio-0.7-source.zip"
+revision = "v0.7-r3"
+archive = "Folio-0.7-r3-source.zip"
 built_with = "x86_64 mainline ABIv1 (nightly 2026-11-24 SDK), GCC 10.5.0"
 
 [launch]

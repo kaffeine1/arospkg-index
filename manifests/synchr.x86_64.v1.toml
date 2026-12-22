@@ -1,6 +1,6 @@
 # Synchr 0.4 for mainline AROS x86_64 (ABIv1), PC.
 # Our own program, published by its author as an asset of the GitHub release
-# v0.4-r1 (one source commit for all three archives). 0.4: folder kinds
+# v0.4-r2 (one source commit for all three archives). 0.4: folder kinds
 # (send-only, receive-only), old versions in .stversions, .stignore, names
 # outside ASCII in the system character set; Data/ from 0.3 and 0.2 is used
 # as it is.
@@ -18,13 +18,13 @@
 status          = "approved"
 id              = "synchr"
 version         = "0.4"
-revision        = 1
+revision        = 2
 summary         = "Keeps drawers in step with Syncthing folders on your other computers"
 category        = "network/misc"
 license         = "MIT; bundled parts keep their own licences, see NOTICE.txt"
-url             = "https://github.com/tomaszstaniak/aros-synchr/releases/download/v0.4-r1/Synchr-0.4-r1-aros-x86_64-abiv1-pc.zip"
-size            = 2439702
-sha256          = "02510d82d79cc21593ef94ceb2c37f55b5da9564adc64720ee07c08a94ccb8e3"
+url             = "https://github.com/tomaszstaniak/aros-synchr/releases/download/v0.4-r2/Synchr-0.4-r2-aros-x86_64-abiv1-pc.zip"
+size            = 2434550
+sha256          = "bdec392b9c9e048904548b692c18564a406234e4c68ee4d0a6e18872d218d058"
 kind            = "app"
 arch            = "x86_64"
 abi             = "v1"
@@ -68,7 +68,7 @@ id   = "utility.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-synchr"
-revision   = "v0.4-r1"
+revision   = "v0.4-r2"
 built_with = "official mainline AROS x86_64 SDK of 2026-11-24 (ABIv1), GCC 10.5.0"
 
 [launch]
