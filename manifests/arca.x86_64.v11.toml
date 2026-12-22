@@ -4,7 +4,7 @@
 
 id              = "arca"
 version         = "0.1.1"
-revision        = 2
+revision        = 3
 summary         = "Pack, browse and extract archives with a native Zune interface"
 category        = "utility/archive"
 license         = "MIT; bundled libraries and helpers retain their own licences"
@@ -20,10 +20,10 @@ post_install_notes = [
   "Keep unarc-7z and unarc-lha beside Arca. Preferences are stored in ENVARC:Arca.prefs.",
   "Older SFS versions cannot seek inside archive files larger than 2 GB; use smaller archives or split volumes.",
 ]
-sha256          = "4e6c26675694235063d0fdc327b3b9b3700d021b5a0829b88347f25e3dc74fa0"
-size            = 3626626
+sha256          = "555e6d06da00c403010861a163163a6eb215005c04283d083c0f5f6b6962caa0"
+size            = 3648047
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/arca/releases/download/v0.1.1-r2/Arca-0.1.1-r2-aros-x86_64-abiv11-pc.zip"
+url             = "https://github.com/tomaszstaniak/arca/releases/download/v0.1.1-r3/Arca-0.1.1-r3-aros-x86_64-abiv11-pc.zip"
 
 [[requires_system]]
 type = "library"
@@ -40,7 +40,7 @@ min_version = 19
 
 [source]
 repository = "https://github.com/tomaszstaniak/arca"
-revision = "v0.1.1-r2"
+revision = "v0.1.1-r3"
 built_with = "AROS ABIv11 2026.09 SDK, GCC 10.5.0"
 
 [launch]
