@@ -3,7 +3,7 @@
 # every later submission applies again.
 
 id              = "edgesnap"
-version         = "0.61"
+version         = "0.62"
 revision        = 1
 summary         = "Tile windows by dragging them to an edge"
 category        = "utility/workbench"
@@ -22,10 +22,10 @@ post_install_notes = [
   "If an older EdgeSnap is in SYS:WBStartup (from its Install), remove that one first.",
   "The manual is EdgeSnap.guide in the drawer.",
 ]
-sha256          = "3534fe8a08b8df27911bac91aa22235a48f4a69c6d8bb02c8d72b58426d74cd6"
-size            = 195963
+sha256          = "9d7c32fe7994c88fd2d9f3aa24e0df0dc62ce3c2a5de31243825a6a22028c6ba"
+size            = 177255
 status          = "approved"
-url             = "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-arm64-new-apkg.zip"
+url             = "https://github.com/kaffeine1/edgesnap/releases/download/v0.62/EdgeSnap-0.62-aros-arm64-new-apkg.zip"
 
 [[requires_system]]
 type = "library"
@@ -41,7 +41,7 @@ id = "stdcio.library"
 
 [source]
 repository = "https://github.com/kaffeine1/edgesnap"
-revision = "v0.61"
+revision = "v0.62"
 
 [launch]
 executable = "EdgeSnap"
